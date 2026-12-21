@@ -1,8 +1,8 @@
 /*
-  Tokyo 2027 V1.3.5.2 Service Worker
+  Tokyo 2027 V1.4.1 Service Worker
   更新 CACHE_NAME 可避免 GitHub Pages 還顯示舊版程式。
 */
-const CACHE_NAME = "tokyo-2027-v1-3-5-2";
+const CACHE_NAME = "tokyo-2027-v1-4-1";
 const ASSETS = [
   "./",
   "./index.html",
@@ -11,7 +11,11 @@ const ASSETS = [
   "./js/calendar.js",
   "./js/app.js",
   "./data/training.json",
-  "./manifest.webmanifest"
+  "./data/history.json",
+  "./manifest.webmanifest",
+  "./assets/apple-touch-icon.png",
+  "./assets/icon-192.png",
+  "./assets/icon-512.png"
 ];
 
 self.addEventListener("install", event => {

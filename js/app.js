@@ -1,12 +1,12 @@
 /* =========================================================
-   TOKYO 2027 - app.js (V1.3.5)
+   TOKYO 2027 - app.js (V1.4.1)
    ---------------------------------------------------------
    這支檔案是網站的「主控制器」。
 
    一般修改「課表內容」時，不需要改這裡；
    請優先修改 data/training.json。
 
-   V1.3.5 新增：
+   V1.4.0 更新：
    1) Today 身體狀態：READY / TIRED / SORE
    2) 依狀態推薦 MAIN / FATIGUE / RECOVERY
    3) 完成後紀錄 RPE 1~10
@@ -14,12 +14,15 @@
    5) 近一週 / 近一月訓練統計
    6) Tokyo Journey：完成正式訓練就往東京前進
    7) 9:16 社群分享卡（可分享 / 下載 PNG）
+   8) 解鎖 Race / Course 頁面
+   9) 課表改為 2026/12/21 開始，整合 Day A / Day B / Day C 肌力
 
    目前仍使用 localStorage，沒有跨裝置同步。
    ========================================================= */
 
 const App = {
   data: null,
+  historyData: null,
   workoutMap: new Map(),
   phaseMap: new Map(),
   view: "today",
@@ -30,6 +33,7 @@ const App = {
   statsRange: "week",
   shareBlob: null,
   shareFilename: "tokyo-2027-training.png",
+  pacePlannerTime: "3:58:30",
 
   async init() {
     try {
@@ -37,6 +41,17 @@ const App = {
       if (!response.ok) throw new Error("training.json 載入失敗");
 
       this.data = await response.json();
+
+      // 歷史課表與新版課表分開載入。
+      // 如果舊歷史檔案沒載入成功，不應影響新版課表正常使用。
+      try {
+        const historyResponse = await fetch("data/history.json", { cache: "no-store" });
+        if (!historyResponse.ok) throw new Error("歷史課表載入失敗");
+        this.historyData = await historyResponse.json();
+      } catch (historyError) {
+        console.warn("歷史課表無法載入，請確認 data/history.json 是否已上傳。", historyError);
+        this.historyData = { phases: [] };
+      }
       this.indexData();
       this.bindNavigation();
       this.bindDialog();
@@ -58,12 +73,24 @@ const App = {
     this.workoutMap.clear();
     this.phaseMap.clear();
 
+    // 先載入歷史課表到日曆索引，但不放進正式計畫 phases。
+    // 因此後續 getAllWorkouts()、Phase 進度、Tokyo Journey 都只計算新課表。
+    (this.historyData?.phases || []).forEach(phase => {
+      this.phaseMap.set(phase.id, phase);
+      phase.workouts.forEach(workout => {
+        workout.phaseId = phase.id;
+        workout.isHistory = true;
+        this.workoutMap.set(workout.date, workout);
+      });
+    });
+
+    // 新版 12/21 以後課表優先，與歷史日期衝突時不覆寫新的訓練內容。
     this.data.phases.forEach(phase => {
       this.phaseMap.set(phase.id, phase);
       phase.workouts.forEach(workout => {
         workout.phaseId = phase.id;
         if (this.workoutMap.has(workout.date)) {
-          console.warn(`同一天有兩堂正式課：${workout.date}。目前只保留最後一堂。`);
+          console.warn(`歷史課表與新版課表同一天：${workout.date}，以新版為準。`);
         }
         this.workoutMap.set(workout.date, workout);
       });
@@ -118,6 +145,8 @@ const App = {
   render() {
     this.applyAccent();
     if (this.view === "calendar") this.renderCalendar();
+    else if (this.view === "race") this.renderRace();
+    else if (this.view === "course") this.renderCourse();
     else this.renderToday();
   },
 
@@ -423,6 +452,7 @@ const App = {
         <div class="workout-heading">
           <div>
             <span class="category-badge">${this.categoryLabel(workout.category)}</span>
+            ${workout.isHistory ? '<span class="history-badge">歷史課表</span>' : ''}
             <div class="workout-type" style="margin-top:10px">${this.categoryDescription(workout.category)}</div>
             <h3>${workout.title}</h3>
           </div>
@@ -616,7 +646,13 @@ const App = {
           }).join("")}
         </div>
 
+        <p class="history-explainer">2026/10/12～12/20 為歷史課表，可點日期查看原內容與舊勾選；新版完成率及 Journey 自 12/21 起獨立計算。</p>
         <div class="phase-legend">
+          ${(this.historyData?.phases || []).map(phase => `
+            <div class="legend-item history-legend">
+              <span class="legend-dot" style="background:${phase.color}"></span>
+              <span>歷史紀錄 · ${phase.name}</span>
+            </div>`).join("")}
           ${this.data.phases.map(phase => `
             <div class="legend-item">
               <span class="legend-dot" style="background:${phase.color}"></span>
@@ -717,6 +753,7 @@ const App = {
         <div class="dialog-head">
           <div>
             <span class="phase-pill">${phase.label}</span>
+            ${workout.isHistory ? '<div class="history-note">這是 12/21 前的原始訓練課表；既有打勾及回饋記錄沿用手機本機資料。</div>' : ''}
             <div style="margin-top:12px"><span class="category-badge">${this.categoryLabel(workout.category)}</span></div>
             <h2 style="margin-top:12px">${workout.title}</h2>
             <p class="workout-meta">${TokyoCalendar.longDateLabel(workout.date)} · ${workout.summary}</p>
@@ -1090,6 +1127,106 @@ const App = {
     anchor.click();
     anchor.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
+  },
+
+
+  /* ---------------------------------------------------------
+     RACE
+     --------------------------------------------------------- */
+  renderRace() {
+    const app = document.getElementById("app");
+    const info = this.data.raceInfo || {};
+    const today = new Date();
+    today.setHours(0,0,0,0);
+    const daysToRace = Math.max(0, Math.ceil((TokyoCalendar.parseISODate(this.data.raceDate) - today) / 86400000));
+    app.innerHTML = `
+      <section class="card hero-card">
+        <span class="phase-pill">RACE PLAN</span>
+        <h2 class="hero-title">${info.goalTitle || "SUB 4"}</h2>
+        <p class="hero-subtitle">目標完賽時間 ${info.targetTime || "3:58:30"} · 平均配速 ${info.averagePace || "5:39 /km"}</p>
+        <div class="metrics metrics-four">
+          <div class="metric"><strong>${daysToRace}</strong><span>距離比賽天數</span></div>
+          <div class="metric"><strong>${info.targetTime || "3:58:30"}</strong><span>目標時間</span></div>
+          <div class="metric"><strong>${info.averagePace || "5:39 /km"}</strong><span>平均配速</span></div>
+          <div class="metric"><strong>${info.halfTarget || "Half 1:59 內"}</strong><span>半馬通過</span></div>
+        </div>
+      </section>
+
+      <div class="section-title"><h2>PACE STRATEGY</h2><small>破四配速計畫</small></div>
+      <section class="card">
+        <div class="info-grid two-col">
+          ${(info.strategyBlocks || []).map(block => `
+            <div class="info-card compact">
+              <span class="info-kicker">${block.label}</span>
+              <h3>${block.pace}</h3>
+              <p>${block.note}</p>
+            </div>`).join("")}
+        </div>
+      </section>
+
+      <div class="section-title"><h2>CHECKPOINT SPLITS</h2><small>重點分段</small></div>
+      <section class="card">
+        <div class="split-table">
+          ${(info.splits || []).map(split => `
+            <div class="split-row"><span>${split.point}</span><strong>${split.time}</strong></div>`).join("")}
+        </div>
+      </section>
+
+      <div class="section-title"><h2>FUEL & RACE WEEK</h2><small>補給與比賽週提醒</small></div>
+      <section class="card">
+        <div class="info-grid two-col">
+          <div class="info-card">
+            <span class="info-kicker">FUELING</span>
+            <ul class="list-check">${(info.fueling || []).map(item => `<li>${item}</li>`).join("")}</ul>
+          </div>
+          <div class="info-card">
+            <span class="info-kicker">RACE WEEK</span>
+            <ul class="list-check">${(info.raceWeekChecklist || []).map(item => `<li>${item}</li>`).join("")}</ul>
+          </div>
+        </div>
+      </section>`;
+  },
+
+  /* ---------------------------------------------------------
+     COURSE
+     --------------------------------------------------------- */
+  renderCourse() {
+    const app = document.getElementById("app");
+    const info = this.data.courseInfo || {};
+    app.innerHTML = `
+      <section class="card hero-card">
+        <span class="phase-pill">COURSE INFO</span>
+        <h2 class="hero-title">東京馬賽道重點</h2>
+        <p class="hero-subtitle">${info.overview?.profile || "整體偏高速，但後段仍要守住節奏。"}</p>
+        <div class="metrics metrics-two">
+          <div class="metric"><strong>START</strong><span>${info.overview?.start || "東京都廳"}</span></div>
+          <div class="metric"><strong>FINISH</strong><span>${info.overview?.finish || "行幸通り終點"}</span></div>
+        </div>
+      </section>
+
+      <div class="section-title"><h2>COURSE TIMELINE</h2><small>依距離看重點</small></div>
+      <section class="card course-timeline">
+        ${(info.highlights || []).map(item => `
+          <div class="timeline-item">
+            <div class="timeline-km">${item.km}</div>
+            <div class="timeline-body">
+              <h3>${item.title}</h3>
+              <p>${item.detail}</p>
+            </div>
+          </div>`).join("")}
+      </section>
+
+      <div class="section-title"><h2>OFFICIAL MARKERS</h2><small>公開路線關鍵點</small></div>
+      <section class="card">
+        <ul class="list-check">${(info.officialMarkers || []).map(item => `<li>${item}</li>`).join("")}</ul>
+      </section>
+
+      <div class="section-title"><h2>COURSE TIPS</h2><small>實戰提醒</small></div>
+      <section class="card">
+        <div class="info-grid one-col">
+          ${(info.tips || []).map(item => `<div class="info-card compact"><p>${item}</p></div>`).join("")}
+        </div>
+      </section>`;
   },
 
   registerServiceWorker() {

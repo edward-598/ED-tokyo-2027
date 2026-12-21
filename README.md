@@ -1,102 +1,18 @@
-# Tokyo 2027 Training — V1.3.5.2
+# Tokyo 2027 Training - V1.4.1
 
-個人東京馬拉松訓練追蹤網站，適合直接部署到 GitHub Pages。
+本版本更新重點：
+1. 課表更新為 2026/12/21 開始，到 2027/03/07 東京馬。
+2. 整合 6 張肌力規劃：Day A 下肢器械、Day B 上肢負重、Day C 跑者專項、核心穩定與足弓、重量進階 / 膝蓋管理原則。
+3. 固定週三為教練課 / 間歇，週日為長距離 LSD。
+4. 保留雨備課表、疲勞版課表、Today 狀態、RPE、分享卡。
+5. 解鎖 Race 與 Course 頁面：加入東京馬賽道重點與破四配速計畫。
 
-## V1.3.5.2 新功能
 
-### 1. Today 身體狀態
-每天打開 Today 可先選：
-
-- `READY`：建議主課表 MAIN
-- `TIRED`：建議 FATIGUE 疲勞版
-- `SORE`：優先 RECOVERY；若是局部疼痛、越動越痛、發燒或明顯不適，停止訓練並優先恢復
-
-選擇會儲存在目前裝置的 localStorage。
-
-### 2. RPE + Legs Feedback
-完成一堂訓練後可記錄：
-
-- RPE：1～10
-- Legs：GOOD / HEAVY / SORE
-
-舊版已經打勾的紀錄仍可沿用；有需要時再補 RPE / Legs 即可。
-
-### 3. 近一週 / 近一月 Training Record
-Today 頁新增：
-
-- 整體正式訓練完成率
-- RUN 完成率
-- STRENGTH 完成率
-- GYM 完成率
-- RECOVERY 完成率
-- 完成公里數
-- 完成 Sessions
-- 平均 RPE
-
-`CLASS` 仍併入 RUN；`RECOVERY` 有記錄完成率，但不灌高正式 Journey 進度。
-
-### 4. Tokyo Journey
-Tokyo Journey = 已完成正式 Session / 全部正式 Session。
-
-- RUN / CLASS / STRENGTH / GYM：計入
-- RECOVERY：保留紀錄，但不計入 Journey
-
-完成一堂正式訓練，飛機就會往 TOKYO 前進。
-
-### 5. 社群分享卡
-Training Record 可切換：
-
-- THIS WEEK
-- THIS MONTH
-
-並產生 9:16 PNG 分享卡。手機瀏覽器支援 Web Share 時可直接開啟系統分享選單；否則可下載 PNG。
-
-## 資料保存方式
-
-目前沒有加入跨裝置後台。
-
-所有個人紀錄仍存在目前瀏覽器的 `localStorage`：
-
-- 完成狀態
-- MAIN / RAIN / FATIGUE
-- READY / TIRED / SORE
-- RPE
-- GOOD / HEAVY / SORE
-
-所以：
-
-- 同一支手機 + 同一瀏覽器：下次打開仍會保留
-- 手機與電腦：不會同步
-- 清除瀏覽器網站資料：可能清除紀錄
-
-## 課表資料
-
-課表本身仍放在：
-
-`data/training.json`
-
-如果只是調整某天課表、公里數、配速或內容，優先修改這個檔案，不需要改 `app.js`。
-
-## GitHub Pages 更新方式
-
-如果已經有 V1.3.1：
-
-1. 解壓縮 V1.3.5.2
-2. 把解壓後的所有檔案與資料夾上傳到原本 Repository 根目錄
-3. 覆蓋同名檔案
-4. Commit changes
-5. 等待 GitHub Pages 重新部署
-
-建議 Commit message：
-
-`Update Tokyo 2027 to V1.3.5.2 - Add status RPE journey share card`
-
-## 主要檔案
-
-- `index.html`：頁面骨架、Dialog
-- `css/styles.css`：全部 UI 樣式
-- `js/app.js`：Today / Calendar / RPE / Journey / Share Card 主邏輯
-- `js/storage.js`：localStorage 個人紀錄
-- `js/calendar.js`：日曆日期工具
-- `data/training.json`：Phase 與每天課表
-- `sw.js`：PWA Cache
+## V1.4.1 歷史訓練紀錄相容性
+- `data/history.json` 保留原 V1.3.5.2 的 2026/10/12～12/20 共 52 堂舊課表。
+- Calendar 可點選這些日期，看到以前的課表與勾選（完成紀錄仍在同一支手機 localStorage）。
+- 2026/12/21～2027/03/07 仍以新版 `data/training.json` 為準。
+- 首頁 Phase 進度、Training Record 本週／本月統計、Tokyo Journey 僅計算新版正式課表，不把歷史課表的完成次數重複納入。
+- 課表及存檔原本就以 `YYYY-MM-DD` 日期作為索引；此更新不更改 storage.js 或 localStorage key。
+- 請不要按 Reset，也不要清除 Safari 網站資料，否則先前打勾資料會遺失。
+- 本次程式包也包含原本的粉紅 TOKYO 2027 App icon 設定，避免覆蓋 GitHub 檔案時圖示被移除。
