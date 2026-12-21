@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d12"/>
+      <stop offset="100%" stop-color="#131821"/>
+    </linearGradient>
+    <linearGradient id="route" x1="180" y1="140" x2="980" y2="760">
+      <stop offset="0%" stop-color="#FFC1E0"/>
+      <stop offset="45%" stop-color="#76E0FF"/>
+      <stop offset="100%" stop-color="#FFD36B"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff">
+    <path d="M80 120H1120"/><path d="M80 240H1120"/><path d="M80 360H1120"/><path d="M80 480H1120"/><path d="M80 600H1120"/><path d="M80 720H1120"/>
+    <path d="M180 80V820"/><path d="M360 80V820"/><path d="M540 80V820"/><path d="M720 80V820"/><path d="M900 80V820"/>
+  </g>
+  <text x="80" y="86" fill="#ffffff" font-family="Arial, 'Noto Sans TC', sans-serif" font-size="34" font-weight="700">TOKYO MARATHON COURSE MAP</text>
+  <text x="80" y="126" fill="#B4BAC7" font-family="Arial, 'Noto Sans TC', sans-serif" font-size="20">依東京馬官方公開路線整理的簡化示意圖（非精確比例地圖）</text>
+
+  <g filter="url(#shadow)">
+    <rect x="62" y="160" width="1076" height="680" rx="28" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)"/>
+  </g>
+
+  <path d="M190 220
+           C 250 210, 300 200, 360 240
+           C 430 285, 470 270, 560 250
+           C 650 230, 700 270, 720 350
+           C 740 430, 680 500, 640 545
+           C 600 590, 590 650, 670 670
+           C 760 693, 860 670, 930 610
+           C 1000 550, 1020 500, 1000 445
+           C 980 390, 935 370, 860 390
+           C 790 410, 760 365, 760 310
+           C 760 250, 810 220, 900 220"
+        stroke="url(#route)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- markers -->
+  <g font-family="Arial, 'Noto Sans TC', sans-serif">
+    <g>
+      <circle cx="190" cy="220" r="12" fill="#FFC1E0" stroke="#ffffff" stroke-width="3"/>
+      <rect x="110" y="245" width="180" height="74" rx="18" fill="#11161E" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="130" y="275" fill="#ffffff" font-size="18" font-weight="700">START｜東京都廳</text>
+      <text x="130" y="302" fill="#B4BAC7" font-size="15">0K・Shinjuku</text>
+    </g>
+    <g>
+      <circle cx="560" cy="250" r="10" fill="#76E0FF" stroke="#ffffff" stroke-width="3"/>
+      <rect x="450" y="154" width="220" height="74" rx="18" fill="#11161E" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="470" y="184" fill="#ffffff" font-size="18" font-weight="700">10.6K｜上野廣小路折返</text>
+      <text x="470" y="211" fill="#B4BAC7" font-size="15">Uenohirokoji Turning Point</text>
+    </g>
+    <g>
+      <circle cx="705" cy="486" r="10" fill="#76E0FF" stroke="#ffffff" stroke-width="3"/>
+      <rect x="728" y="472" width="240" height="74" rx="18" fill="#11161E" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="748" y="502" fill="#ffffff" font-size="18" font-weight="700">Half｜兩國附近</text>
+      <text x="748" y="529" fill="#B4BAC7" font-size="15">21.0975K</text>
+    </g>
+    <g>
+      <circle cx="640" cy="545" r="10" fill="#76E0FF" stroke="#ffffff" stroke-width="3"/>
+      <rect x="370" y="520" width="238" height="74" rx="18" fill="#11161E" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="390" y="550" fill="#ffffff" font-size="18" font-weight="700">23.95K｜富岡八幡宮折返</text>
+      <text x="390" y="577" fill="#B4BAC7" font-size="15">Tomioka Hachimangu</text>
+    </g>
+    <g>
+      <circle cx="930" cy="610" r="10" fill="#FFD36B" stroke="#ffffff" stroke-width="3"/>
+      <rect x="840" y="632" width="210" height="74" rx="18" fill="#11161E" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="860" y="662" fill="#ffffff" font-size="18" font-weight="700">37.5K｜田町站折返</text>
+      <text x="860" y="689" fill="#B4BAC7" font-size="15">Tamachi Station</text>
+    </g>
+    <g>
+      <circle cx="900" cy="220" r="12" fill="#FFD36B" stroke="#ffffff" stroke-width="3"/>
+      <rect x="845" y="120" width="235" height="74" rx="18" fill="#11161E" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="865" y="150" fill="#ffffff" font-size="18" font-weight="700">FINISH｜行幸通り終點</text>
+      <text x="865" y="177" fill="#B4BAC7" font-size="15">42.195K・Wadakura Gate</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="84" y="748" width="1020" height="64" rx="20" fill="#0F141C" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="112" y="788" fill="#ffffff" font-size="18" font-family="Arial, 'Noto Sans TC', sans-serif" font-weight="700">賽道提醒：</text>
+    <text x="220" y="788" fill="#B4BAC7" font-size="18" font-family="Arial, 'Noto Sans TC', sans-serif">前段略下坡易過快｜中段平穩好巡航｜35K 後田町折返最考驗耐性</text>
+  </g>
+</svg>

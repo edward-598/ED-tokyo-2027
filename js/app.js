@@ -6,7 +6,7 @@
    一般修改「課表內容」時，不需要改這裡；
    請優先修改 data/training.json。
 
-   V1.4.0 更新：
+   V1.4.2 更新：
    1) Today 身體狀態：READY / TIRED / SORE
    2) 依狀態推薦 MAIN / FATIGUE / RECOVERY
    3) 完成後紀錄 RPE 1~10
@@ -1202,6 +1202,12 @@ const App = {
           <div class="metric"><strong>START</strong><span>${info.overview?.start || "東京都廳"}</span></div>
           <div class="metric"><strong>FINISH</strong><span>${info.overview?.finish || "行幸通り終點"}</span></div>
         </div>
+      </section>
+
+      <div class="section-title"><h2>COURSE MAP</h2><small>賽道地圖</small></div>
+      <section class="card map-card">
+        <img class="course-map-image" src="assets/tokyo-course-map.svg" alt="東京馬拉松賽道簡化示意圖，標示起點、上野廣小路折返、半馬、富岡八幡宮折返、田町站折返與終點。" />
+        <p class="history-note">此圖為依東京馬官方公開賽道路線整理的簡化示意圖，用於網站快速閱讀；實際細節仍以官方賽道圖與大會公告為準。</p>
       </section>
 
       <div class="section-title"><h2>COURSE TIMELINE</h2><small>依距離看重點</small></div>

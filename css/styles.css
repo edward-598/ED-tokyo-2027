@@ -929,3 +929,8 @@ h3 { font-size: 1rem; margin-bottom: 8px; }
   font-size: .85rem;
   line-height: 1.5;
 }
+
+
+/* V1.4.2：Course map */
+.map-card { display:grid; gap:14px; }
+.course-map-image { width:100%; display:block; border-radius:20px; border:1px solid rgba(255,255,255,0.08); background:#0b0d12; }
