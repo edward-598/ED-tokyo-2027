@@ -1,0 +1,227 @@
+{
+  "version": "1.4.4",
+  "lastVerified": "2026-12-21",
+  "expo": {
+    "date": "2027-03-05",
+    "label": "3/5（五）｜EXPO 選手報到",
+    "start": "JR 東京站",
+    "end": "東京國際展示場 南展示棟",
+    "time": "建議預留約 45–60 分鐘（含轉乘及步行；非班表保證）",
+    "venueHours": "選手報到：10:00–20:30；EXPO 展覽：10:00–21:00（20:30 前入場）",
+    "fact": "2027 年官方已公告：參賽者本人須在指定期間領取號碼布，需查驗附照片證件。",
+    "transport": [
+      {
+        "name": "① 東京站入站",
+        "line": "JR 山手線（外回り／品川、澀谷方向）",
+        "detail": "於「東京站」進 JR 改札口；搭往「有樂町 → 新橋」方向的山手線。",
+        "highlight": "東京 → 有樂町 → 新橋（2 站）"
+      },
+      {
+        "name": "② 新橋站轉乘",
+        "line": "百合海鷗線 ゆりかもめ（U01）",
+        "detail": "在「新橋站」出 JR 閘門，依「ゆりかもめ」標示步行轉乘，在新橋站 U01 進站，搭往「豐洲」方向。",
+        "highlight": "新橋 U01 → 東京ビッグサイト U11"
+      },
+      {
+        "name": "③ 東京國際展示場站下車",
+        "line": "東京ビッグサイト站（U11）",
+        "detail": "於「東京ビッグサイト」下車，出站後往 Tokyo Big Sight 主入口，沿指標步行至「南展示棟」的選手報到處。",
+        "highlight": "站外步行約 8–12 分鐘至南展示棟；以現場人流動線為準"
+      }
+    ],
+    "checks": [
+      {
+        "id": "expo-passport",
+        "label": "護照正本（官方指定可用身分證明文件）",
+        "required": true
+      },
+      {
+        "id": "expo-voucher",
+        "label": "My Entry 的號碼布領取憑證／Bib Exchange Voucher（先下載備用）",
+        "required": true
+      },
+      {
+        "id": "expo-login",
+        "label": "手機可登入 My Entry、頁面截圖／離線備份",
+        "required": false
+      },
+      {
+        "id": "expo-suica",
+        "label": "Suica／交通 IC 卡、手機與行動電源",
+        "required": false
+      },
+      {
+        "id": "expo-weather",
+        "label": "防雨外套、舒適鞋、水、簡單點心",
+        "required": false
+      },
+      {
+        "id": "expo-bag",
+        "label": "領取後確認號碼布、計時晶片、手環、寄物袋（如有付費申請）",
+        "required": true
+      },
+      {
+        "id": "expo-bibinfo",
+        "label": "核對起跑分區／指定入場 Gate、寄物規則與官方跑者手冊",
+        "required": true
+      }
+    ],
+    "sourceUrls": [
+      "https://www.marathon.tokyo/en/participants/guideline/",
+      "https://www.marathon.tokyo/en/faq/",
+      "https://www.bigsight.jp/english/visitor/access/"
+    ]
+  },
+  "start": {
+    "date": "2027-03-07",
+    "label": "3/7（日）｜飯店 → 起點",
+    "start": "Tosei Hotel Cocone Ueno Okachimachi",
+    "end": "東京都廳起點（新宿）",
+    "time": "地鐵與步行約 35–50 分鐘；另加安檢／寄物／排隊緩衝（建議提早抵達）",
+    "venueHours": "官方馬拉松 09:10 起跑；實際入場 Gate、開閉門與寄物截止請依 2027 跑者手冊。",
+    "fact": "都營大江戶線上野御徒町站與都廳前站可同線到達；比賽當天可能有出入口管制。",
+    "transport": [
+      {
+        "name": "① 從飯店出發",
+        "line": "步行至都營大江戶線「上野御徒町站」（E09）",
+        "detail": "從飯店步行約 3–5 分鐘，認「都営大江戸線／Ueno-okachimachi（E09）」入口；不要誤進 JR 御徒町站。",
+        "highlight": "飯店 → 上野御徒町站 E09"
+      },
+      {
+        "name": "② 上野御徒町站入站",
+        "line": "都營大江戶線（往飯田橋／都廳前方向）",
+        "detail": "搭乘經「本鄉三丁目、飯田橋、新宿西口」方向往「都廳前」的列車，無須轉乘。",
+        "highlight": "上野御徒町 E09 → 都廳前 E28（依車站標示搭車）"
+      },
+      {
+        "name": "③ 都廳前站出站",
+        "line": "都廳前站（E28）",
+        "detail": "抵達後依官方指定「起跑分區／Gate」及當日開放出口步行至起點安檢區；封路可能影響平時的地面出口。",
+        "highlight": "不要只依導航直奔東京都廳，先找指定 Gate"
+      }
+    ],
+    "checks": [
+      {
+        "id": "race-bib",
+        "label": "號碼布＋計時晶片（確實固定在胸前）",
+        "required": true
+      },
+      {
+        "id": "race-band",
+        "label": "EXPO 發放的跑者識別手環（如大會規定，切勿自行拆下）",
+        "required": true
+      },
+      {
+        "id": "race-phone",
+        "label": "手機、Suica／交通 IC 卡、少量現金",
+        "required": false
+      },
+      {
+        "id": "race-gels",
+        "label": "能量膠／補給與飲水計畫（僅帶平時練習過的）",
+        "required": false
+      },
+      {
+        "id": "race-outfit",
+        "label": "跑鞋、襪子、比賽服、遮陽或防寒配件",
+        "required": true
+      },
+      {
+        "id": "race-bag",
+        "label": "若已購買寄物：官方寄物袋、貼紙與規定內的賽後衣物",
+        "required": false
+      },
+      {
+        "id": "race-gate",
+        "label": "記下 2027 跑者手冊的 Gate、寄物車／截止時間與入場規定",
+        "required": true
+      },
+      {
+        "id": "race-emergency",
+        "label": "號碼布背面緊急聯絡資訊與個人緊急聯絡方式",
+        "required": true
+      }
+    ],
+    "sourceUrls": [
+      "https://www.marathon.tokyo/en/about/outline/",
+      "https://www.marathon.tokyo/en/faq/",
+      "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/ueno-okachimachi.html"
+    ]
+  },
+  "finish": {
+    "date": "2027-03-07",
+    "label": "3/7（日）｜終點／寄物領取 → 飯店",
+    "start": "行幸通り終點／大會寄物領取區",
+    "end": "Tosei Hotel Cocone Ueno Okachimachi",
+    "time": "領物及出管制區時間不固定；自東京站進站後車程約 8–10 分鐘，另加步行。",
+    "venueHours": "寄物僅適用已付費申請者。官方稱 2027 年 2 月中旬才會公告確切寄物領取位置及動線。",
+    "fact": "終點在東京站前行幸通，寄物按號碼布色別分流；領完後依當天開放動線前往東京站。",
+    "transport": [
+      {
+        "name": "① 完賽後領取物資／寄物",
+        "line": "東京馬終點服務區（位置待官方跑者手冊）",
+        "detail": "領完完賽物資後，若有使用付費寄物，依號碼布顏色往指定領物處；先換乾衣、補水，再依出口指示離開。",
+        "highlight": "寄物領取區 ≠ 3/5 EXPO 展場；各色領取區位置尚未公布"
+      },
+      {
+        "name": "② 步行至 JR 東京站",
+        "line": "東京站 Marunouchi／丸之內側（依當天開放動線）",
+        "detail": "請依 2027 大會開放出口前往 JR 東京站。終點附近到東京站平時步行約 5–10 分鐘，但賽後可能需要繞路。",
+        "highlight": "從東京站的 JR 改札口進站"
+      },
+      {
+        "name": "③ 東京站進 JR",
+        "line": "JR 山手線內回り（上野、池袋方向）",
+        "detail": "在「東京站」搭山手線往「神田 → 秋葉原 → 御徒町」方向。",
+        "highlight": "東京 → 神田 → 秋葉原 → 御徒町（3 站）"
+      },
+      {
+        "name": "④ 御徒町站下車",
+        "line": "JR 御徒町站（Okachimachi）",
+        "detail": "在 JR 御徒町站下車，從南口步行約 2–4 分鐘回 Tosei Hotel Cocone Ueno Okachimachi。",
+        "highlight": "御徒町站南口 → 飯店"
+      }
+    ],
+    "checks": [
+      {
+        "id": "finish-medal",
+        "label": "完賽獎牌、完賽物資與號碼布",
+        "required": true
+      },
+      {
+        "id": "finish-bag",
+        "label": "已申請寄物者：依號碼布色別領回寄物袋並核對物品",
+        "required": true
+      },
+      {
+        "id": "finish-phone",
+        "label": "手機、交通 IC 卡、飯店資訊",
+        "required": false
+      },
+      {
+        "id": "finish-warm",
+        "label": "保暖外套、乾襪與乾淨衣物（若有寄物）",
+        "required": false
+      },
+      {
+        "id": "finish-fuel",
+        "label": "水、電解質與容易消化的食物",
+        "required": false
+      },
+      {
+        "id": "finish-exit",
+        "label": "先確認大會指定的終點出口與實際可進站入口",
+        "required": true
+      },
+      {
+        "id": "finish-health",
+        "label": "若頭暈、噁心或行走困難，先找醫療人員，不急著搭車",
+        "required": false
+      }
+    ],
+    "sourceUrls": [
+      "https://www.marathon.tokyo/en/faq/",
+      "https://www.marathon.tokyo/en/about/course/"
+    ]
+  }
+}

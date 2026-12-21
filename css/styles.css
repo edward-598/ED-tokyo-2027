@@ -934,3 +934,50 @@ h3 { font-size: 1rem; margin-bottom: 8px; }
 /* V1.4.2：Course map */
 .map-card { display:grid; gap:14px; }
 .course-map-image { width:100%; display:block; border-radius:20px; border:1px solid rgba(255,255,255,0.08); background:#0b0d12; }
+
+
+/* ==========================================================
+   V1.4.4：交通／行前準備頁與底部第五分頁
+   ========================================================== */
+.bottom-nav { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.bottom-nav .nav-item { min-width: 0; padding: 8px 1px; font-size: 0.68rem; }
+@media (max-width: 390px) { .bottom-nav { padding-left: 5px; padding-right: 5px; } .bottom-nav .nav-item { font-size: 0.64rem; } }
+.transit-hero { margin-bottom: 18px; }
+.transit-overview { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-top: 18px; }
+.transit-jump { padding: 12px 7px; border-radius: 14px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.035); text-decoration: none; color: var(--text); text-align: center; display: flex; flex-direction: column; gap: 6px; }
+.transit-jump strong { font-size: .95rem; }
+.transit-jump span { font-size: .67rem; line-height: 1.45; color: var(--muted); }
+.transit-meta { color: var(--muted); font-size: .72rem; margin: 16px 0 0; line-height: 1.6; }
+.transit-section { margin-top: 16px; }
+.transit-section-header { display: flex; gap: 10px; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.transit-section-code { color: var(--transit-accent); font-size: .74rem; font-weight: 850; letter-spacing: .09em; }
+.transit-section-header h2 { font-size: 1.2rem; margin: 6px 0 4px; }
+.transit-section-header p { color: var(--muted); font-size: .78rem; margin: 0; }
+.transit-bubble { border:1px solid var(--transit-accent); border-radius:999px; padding: 5px 8px; font-size: .65rem; color:var(--transit-accent); white-space:nowrap; }
+.transit-route-title { font-size: 1.03rem; font-weight: 800; margin: 18px 0 7px; }
+.transit-duration { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+.transit-notice { padding: 11px 12px; font-size: .8rem; line-height: 1.65; color: var(--text); border-left: 3px solid var(--transit-accent); background: rgba(255,255,255,.04); border-radius: 0 10px 10px 0; }
+.transit-steps { display: grid; gap: 0; margin-top: 16px; }
+.transit-step { display: grid; grid-template-columns: 32px minmax(0,1fr); gap:12px; }
+.transit-step-number { width:29px; height:29px; border-radius: 50%; border: 1px solid var(--transit-accent); color: var(--transit-accent); display:grid; place-items:center; font-weight:800; font-size:.78rem; margin-top: 3px; }
+.transit-step-body { padding: 0 0 18px; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.transit-step-body strong { display:block; font-size: .93rem; margin: 3px 0 5px; }
+.transit-line { display:block; font-size: .77rem; color: var(--transit-accent); margin-bottom: 7px; }
+.transit-step-body p { line-height:1.65; color: #c7cfdb; font-size: .82rem; margin-bottom: 9px; }
+.transit-step-body small { color: var(--muted); font-size:.75rem; line-height:1.6; }
+.transit-map-link { display: block; border-radius: 13px; border:1px solid var(--transit-accent); padding: 12px 14px; text-decoration:none; color: var(--transit-accent); text-align:center; font-weight:800; font-size:.85rem; margin: 3px 0 20px; }
+.transit-check-head { display:flex; justify-content:space-between; gap: 10px; align-items:center; padding-bottom: 12px; }
+.transit-check-head strong { display:block; font-size:.97rem; }
+.transit-check-head span { display:block; margin-top:4px; color:var(--muted); font-size:.73rem; }
+.transit-check-head > span { color: var(--transit-accent); font-size:1.02rem; font-weight:850; margin:0; }
+.transit-checklist { display:grid; gap:7px; }
+.transit-check { display:flex; gap:11px; align-items:flex-start; border:1px solid var(--line); border-radius:12px; padding:11px 12px; cursor:pointer; color:var(--text); background:rgba(255,255,255,.018); }
+.transit-check input { accent-color: #FFC1E0; min-width:19px; min-height:19px; margin: 0; }
+.transit-check > span { font-size:.8rem; line-height:1.65; }
+.transit-check.checked { opacity:.6; }
+.transit-check.checked > span { text-decoration:line-through; }
+.transit-check em { display:inline-block; font-size:.66rem; margin-left:7px; font-style:normal; text-decoration:none; color:var(--transit-accent); }
+.transit-footnote { margin:15px 0 0; color:var(--muted); font-size:.75rem; line-height:1.65; }
+.transit-source-card { margin-top:16px; }
+.transit-source-card p { font-size:.78rem; line-height:1.7; color:var(--muted); }
+.transit-source-card a { display:block; margin-top: 10px; text-decoration:none; color:#FFC1E0; font-size:.8rem; }

@@ -6,7 +6,7 @@
    一般修改「課表內容」時，不需要改這裡；
    請優先修改 data/training.json。
 
-   V1.4.2 更新：
+   V1.4.4 更新：
    1) Today 身體狀態：READY / TIRED / SORE
    2) 依狀態推薦 MAIN / FATIGUE / RECOVERY
    3) 完成後紀錄 RPE 1~10
@@ -23,6 +23,7 @@
 const App = {
   data: null,
   historyData: null,
+  transitData: null,
   workoutMap: new Map(),
   phaseMap: new Map(),
   view: "today",
@@ -51,6 +52,15 @@ const App = {
       } catch (historyError) {
         console.warn("歷史課表無法載入，請確認 data/history.json 是否已上傳。", historyError);
         this.historyData = { phases: [] };
+      }
+      // 交通清單資料與訓練 JSON 分離，交通資訊讀不到也不影響 Today / Training。
+      try {
+        const transitResponse = await fetch("data/transit.json", { cache: "no-store" });
+        if (!transitResponse.ok) throw new Error("交通資訊載入失敗");
+        this.transitData = await transitResponse.json();
+      } catch (transitError) {
+        console.warn("交通資訊無法載入", transitError);
+        this.transitData = null;
       }
       this.indexData();
       this.bindNavigation();
@@ -147,6 +157,7 @@ const App = {
     if (this.view === "calendar") this.renderCalendar();
     else if (this.view === "race") this.renderRace();
     else if (this.view === "course") this.renderCourse();
+    else if (this.view === "transit") this.renderTransit();
     else this.renderToday();
   },
 
@@ -1233,6 +1244,121 @@ const App = {
           ${(info.tips || []).map(item => `<div class="info-card compact"><p>${item}</p></div>`).join("")}
         </div>
       </section>`;
+  },
+
+
+  /* =========================================================
+     V1.4.4 TRANSPORT / EXPO / RACE DAY
+     -----------------------------------------
+     這頁資料從 data/transit.json 讀取。
+     清單儲存鍵獨立，完全不使用 TokyoStorage，
+     不會更改或清除過去的訓練打勾、RPE 或 Tokyo Journey。
+     ========================================================= */
+  readTransitChecks() {
+    try { return JSON.parse(localStorage.getItem("tokyo2027-transit-checks-v1")) || {}; }
+    catch (error) { console.warn("交通清單暫時無法讀取", error); return {}; }
+  },
+
+  saveTransitCheck(id, checked) {
+    const current = this.readTransitChecks();
+    current[id] = !!checked;
+    try { localStorage.setItem("tokyo2027-transit-checks-v1", JSON.stringify(current)); }
+    catch (error) { console.warn("交通清單暫時無法儲存", error); }
+  },
+
+  // 保護靜態資料進入 HTML：此頁顯示的資料由 data/transit.json 提供。
+  transitEscape(text) {
+    return String(text ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"})[ch]);
+  },
+
+  renderTransit() {
+    const app = document.getElementById("app");
+    const data = this.transitData;
+    if (!data) {
+      app.innerHTML = `<section class="card"><h2>交通資訊暫時無法載入</h2><p class="notice">請確認 data/transit.json 已上傳到 GitHub Pages，並重新整理。</p></section>`;
+      return;
+    }
+
+    const escape = text => this.transitEscape(text);
+    const checks = this.readTransitChecks();
+    const sections = [
+      { key:"expo", symbol:"01", day:"03 / 05", subtitle:"EXPO · 選手報到", route:"東京站 → 東京國際展示場南展示棟", color:"#ffbfdc" },
+      { key:"start", symbol:"02", day:"03 / 07", subtitle:"RACE MORNING · 前往起點", route:"飯店 → 東京都廳", color:"#72dff0" },
+      { key:"finish", symbol:"03", day:"03 / 07", subtitle:"AFTER RACE · 寄物與回飯店", route:"東京站 → 御徒町", color:"#ffcf84" }
+    ];
+    const maps = {
+      expo:"https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Station%2C%20Japan&destination=Tokyo%20Big%20Sight%20South%20Exhibition%20Halls%2C%20Tokyo%2C%20Japan&travelmode=transit",
+      start:"https://www.google.com/maps/dir/?api=1&origin=Tosei%20Hotel%20Cocone%20Ueno%20Okachimachi%2C%20Tokyo&destination=Tokyo%20Metropolitan%20Government%20Building%2C%20Tokyo&travelmode=transit",
+      finish:"https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Station%2C%20Japan&destination=Tosei%20Hotel%20Cocone%20Ueno%20Okachimachi%2C%20Tokyo&travelmode=transit"
+    };
+
+    const renderPanel = ({key, symbol, day, subtitle, route, color}) => {
+      const section = data[key];
+      const checkedCount = section.checks.filter(item => checks[item.id]).length;
+      return `
+        <section id="transit-${key}" class="card transit-section" style="--transit-accent:${color}">
+          <header class="transit-section-header">
+            <div><span class="transit-section-code">${symbol} / ${day}</span><h2>${escape(subtitle)}</h2><p>${escape(section.label)}</p></div>
+            <span class="transit-bubble">${key === "expo" ? "EXPO" : key === "start" ? "START" : "FINISH"}</span>
+          </header>
+          <div class="transit-route-title">${escape(route)}</div>
+          <p class="transit-duration">${escape(section.time)}</p>
+          <p class="transit-notice">${escape(section.venueHours)}</p>
+          <div class="transit-steps">
+            ${section.transport.map((step, index) => `
+              <div class="transit-step">
+                <div class="transit-step-number">${index+1}</div>
+                <div class="transit-step-body">
+                  <strong>${escape(step.name)}</strong>
+                  <span class="transit-line">${escape(step.line)}</span>
+                  <p>${escape(step.detail)}</p>
+                  <small>${escape(step.highlight)}</small>
+                </div>
+              </div>`).join("")}
+          </div>
+          <a class="transit-map-link" target="_blank" rel="noopener noreferrer" href="${maps[key]}">開啟 Google Maps 交通路線 ↗</a>
+          <div class="transit-check-head"><div><strong>攜帶文件／物品清單</strong><span>勾選將保留在這台裝置</span></div><span data-transit-progress="${key}">${checkedCount}/${section.checks.length}</span></div>
+          <div class="transit-checklist">
+            ${section.checks.map(item => `<label class="transit-check ${checks[item.id] ? "checked" : ""}">
+              <input type="checkbox" data-transit-check="${escape(item.id)}" data-transit-section="${key}" ${checks[item.id] ? "checked" : ""} />
+              <span>${escape(item.label)}${item.required ? `<em>建議必備</em>` : ""}</span>
+            </label>`).join("")}
+          </div>
+          <p class="transit-footnote">${escape(section.fact)}</p>
+        </section>`;
+    };
+
+    app.innerHTML = `
+      <section class="card hero-card transit-hero">
+        <span class="phase-pill">TOKYO 2027 · TRAVEL</span>
+        <h2 class="hero-title">交通與行前準備</h2>
+        <p class="hero-subtitle">EXPO 領物、比賽日去程、賽後領物回飯店，一頁搞定。</p>
+        <div class="transit-overview">
+          ${sections.map(section=>`<a class="transit-jump" href="#transit-${section.key}"><strong>${section.day}</strong><span>${escape(section.subtitle)}</span></a>`).join("")}
+        </div>
+        <p class="transit-meta">資料查證：${escape(data.lastVerified)}。路線為目前可行的大眾運輸安排；2027 年 3 月列車班次、會場出入口及賽後管制以屆時公告為準。</p>
+      </section>
+      ${sections.map(renderPanel).join("")}
+      <section class="card transit-source-card">
+        <h3>官方資料 / 查詢連結</h3>
+        <p>正式號碼布領取與 EXPO 時段已公告；起點 Gate、寄物車、終點領物分流請以 2027 年 2 月中旬的跑者手冊確認。</p>
+        <a href="https://www.marathon.tokyo/en/participants/guideline/" target="_blank" rel="noopener noreferrer">東京馬 2027 參賽規定 ↗</a>
+        <a href="https://www.marathon.tokyo/en/faq/" target="_blank" rel="noopener noreferrer">東京馬官方 FAQ ↗</a>
+        <a href="https://www.bigsight.jp/english/visitor/access/" target="_blank" rel="noopener noreferrer">東京國際展示場官方交通 ↗</a>
+      </section>`;
+
+    app.querySelectorAll("[data-transit-check]").forEach(input => {
+      input.addEventListener("change", () => {
+        const id = input.dataset.transitCheck;
+        const key = input.dataset.transitSection;
+        this.saveTransitCheck(id, input.checked);
+        input.closest(".transit-check")?.classList.toggle("checked", input.checked);
+        const total = data[key].checks.length;
+        const done = data[key].checks.filter(item => this.readTransitChecks()[item.id]).length;
+        const progress = app.querySelector(`[data-transit-progress="${key}"]`);
+        if (progress) progress.textContent = `${done}/${total}`;
+      });
+    });
   },
 
   registerServiceWorker() {
