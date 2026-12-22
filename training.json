@@ -1,0 +1,3407 @@
+{
+  "appVersion": "1.4.0",
+  "raceDate": "2027-03-07",
+  "phases": [
+    {
+      "id": "phase1",
+      "label": "PHASE 1",
+      "name": "銜接建立期",
+      "color": "#ff4fa3",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-03",
+      "weeks": 2,
+      "weeklyRuns": 3,
+      "weeklyStrength": 2,
+      "workouts": [
+        {
+          "date": "2026-12-21",
+          "week": 1,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2026-12-22",
+          "week": 1,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "8K @ 6:00–6:25 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "8 KM Easy @ 6:00–6:25 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "建立本週跑感，不追配速。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 8
+        },
+        {
+          "date": "2026-12-23",
+          "week": 1,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2026-12-24",
+          "week": 1,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2026-12-25",
+          "week": 1,
+          "category": "strength",
+          "type": "STRENGTH",
+          "shortLabel": "STR",
+          "title": "Day C｜跑者專項肌力",
+          "summary": "單腳穩定 / 足踝 / 跑步經濟性 · 35–45 MIN",
+          "plans": {
+            "main": {
+              "title": "Day C｜跑者專項肌力",
+              "steps": [
+                "台階上步 2–3 × 8–10 / side",
+                "扶握單腳羅馬尼亞硬舉 2–3 × 8–10 / side",
+                "髖外展機 或 彈力帶側走 2–3 組",
+                "站姿提踵 2–3 × 12–15",
+                "脛前肌抬腳 2–3 × 12–15",
+                "Dead Bug 2 × 8–12 / side",
+                "Side Plank 2 × 30–45 秒 / side"
+              ],
+              "note": "重點是單腳穩定、足踝與跑步經濟性；不追求超大重量。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課可直接於室內完成，若沒有器材就用彈力帶、台階或徒手執行。"
+              ],
+              "note": "可搭配 5 分鐘足弓訓練。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Glute Bridge 2 × 12",
+                "台階上步 2 × 8 / side",
+                "Calf Raise 2 × 12",
+                "Short Foot 2 × 30 秒",
+                "Dead Bug 2 × 8 / side"
+              ],
+              "note": "保留穩定刺激，不讓整體疲勞繼續堆高。"
+            }
+          },
+          "duration": "35–45 MIN"
+        },
+        {
+          "date": "2026-12-26",
+          "week": 1,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2026-12-27",
+          "week": 1,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "長距離 LSD",
+          "summary": "24K @ 5:45–6:10 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "24 KM LSD @ 5:45–6:10 /km",
+                "每 40–45 分鐘練一次補給 / 補水",
+                "維持可對話強度，後段注意步頻與姿勢"
+              ],
+              "note": "正式進入長距離節奏。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 24
+        },
+        {
+          "date": "2026-12-28",
+          "week": 2,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / Mobility",
+          "summary": "散步 + Mobility · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2026-12-29",
+          "week": 2,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2026-12-30",
+          "week": 2,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2026-12-31",
+          "week": 2,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復日",
+          "summary": "散步 / 飛輪 / Mobility · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-01-01",
+          "week": 2,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "上肢維持｜減量版",
+          "summary": "上肢 + 核心維持 · 30–40 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "維持動作感與姿勢控制即可；減量期以 2 組、RPE 5–6 為主。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "30–40 MIN"
+        },
+        {
+          "date": "2027-01-02",
+          "week": 2,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-01-03",
+          "week": 2,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "整合長跑",
+          "summary": "20K @ 5:45–6:15 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "20 KM LSD @ 5:45–6:15 /km",
+                "整體放鬆，不追配速",
+                "若遇行程可改 16–20K 之間"
+              ],
+              "note": "跨年 / 行程週以完成為主。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 20
+        }
+      ]
+    },
+    {
+      "id": "phase2",
+      "label": "PHASE 2",
+      "name": "馬拉松專項期",
+      "color": "#44c8ff",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-31",
+      "weeks": 4,
+      "weeklyRuns": 3,
+      "weeklyStrength": 2,
+      "workouts": [
+        {
+          "date": "2027-01-04",
+          "week": 3,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2027-01-05",
+          "week": 3,
+          "category": "run",
+          "type": "節奏跑",
+          "shortLabel": "RUN",
+          "title": "節奏跑",
+          "summary": "2K Easy + 6K Tempo @ 5:20–5:35 + 2K Easy",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "2 KM Easy @ 6:00–6:20 /km",
+                "6 KM Tempo @ 5:20–5:35 /km",
+                "2 KM Easy 收操"
+              ],
+              "note": "穩定輸出，不要跑成間歇。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 10
+        },
+        {
+          "date": "2027-01-06",
+          "week": 3,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-01-07",
+          "week": 3,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "7K @ 6:00–6:25 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "7 KM Easy @ 6:00–6:25 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "延續週三品質課後的恢復感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 7
+        },
+        {
+          "date": "2027-01-08",
+          "week": 3,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day A｜下肢器械肌力",
+          "summary": "下肢器械 + 膝蓋友善進階 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day A｜下肢器械肌力",
+              "steps": [
+                "Leg Press 2–3 × 8–12（由輕到中等重量）",
+                "Leg Extension 2–3 × 8–12",
+                "Seated Leg Curl 2–3 × 8–12",
+                "Hip Thrust / 臀推機 2–3 × 8–12",
+                "Bulgarian Split Squat 2–3 × 8–10 / side（扶握、淺蹲可）",
+                "Standing Calf Raise 2–3 × 12–15"
+              ],
+              "note": "高強度下肢重訓與週三間歇、週日 LSD 至少間隔 48 小時；若膝蓋不適，先降重量、降組數或減少膝屈角度。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課本來就是室內器械課，可直接照主課表執行。"
+              ],
+              "note": "若當天無法到健身房，可改 Day C 的徒手 / 輕器材版本。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Leg Press 2 × 10（RPE 5–6）",
+                "Hamstring Curl 2 × 10",
+                "Hip Thrust 2 × 10",
+                "Calf Raise 2 × 12–15",
+                "伸展與 Mobility 8–10 分鐘"
+              ],
+              "note": "動作品質優先；若隔天上下樓疼痛增加，下一次立即減量。"
+            }
+          },
+          "duration": "45–60 MIN"
+        },
+        {
+          "date": "2027-01-09",
+          "week": 3,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-01-10",
+          "week": 3,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "長距離 LSD",
+          "summary": "26K @ 5:45–6:10 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "26 KM LSD @ 5:45–6:10 /km",
+                "每 40–45 分鐘練一次補給",
+                "後段維持姿勢與步頻"
+              ],
+              "note": "把時間耐力往上拉。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 26
+        },
+        {
+          "date": "2027-01-11",
+          "week": 4,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2027-01-12",
+          "week": 4,
+          "category": "run",
+          "type": "馬拉松配速跑",
+          "shortLabel": "RUN",
+          "title": "馬拉松配速跑",
+          "summary": "2K Easy + 8K MP @ 5:35–5:42 + 2K Easy",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "2 KM Easy",
+                "8 KM Marathon Pace @ 5:35–5:42 /km",
+                "2 KM Easy"
+              ],
+              "note": "開始熟悉破四所需的節奏感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 12
+        },
+        {
+          "date": "2027-01-13",
+          "week": 4,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-01-14",
+          "week": 4,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-01-15",
+          "week": 4,
+          "category": "strength",
+          "type": "STRENGTH",
+          "shortLabel": "STR",
+          "title": "Day C｜跑者專項肌力",
+          "summary": "單腳穩定 / 足踝 / 跑步經濟性 · 35–45 MIN",
+          "plans": {
+            "main": {
+              "title": "Day C｜跑者專項肌力",
+              "steps": [
+                "台階上步 2–3 × 8–10 / side",
+                "扶握單腳羅馬尼亞硬舉 2–3 × 8–10 / side",
+                "髖外展機 或 彈力帶側走 2–3 組",
+                "站姿提踵 2–3 × 12–15",
+                "脛前肌抬腳 2–3 × 12–15",
+                "Dead Bug 2 × 8–12 / side",
+                "Side Plank 2 × 30–45 秒 / side"
+              ],
+              "note": "重點是單腳穩定、足踝與跑步經濟性；不追求超大重量。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課可直接於室內完成，若沒有器材就用彈力帶、台階或徒手執行。"
+              ],
+              "note": "可搭配 5 分鐘足弓訓練。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Glute Bridge 2 × 12",
+                "台階上步 2 × 8 / side",
+                "Calf Raise 2 × 12",
+                "Short Foot 2 × 30 秒",
+                "Dead Bug 2 × 8 / side"
+              ],
+              "note": "保留穩定刺激，不讓整體疲勞繼續堆高。"
+            }
+          },
+          "duration": "35–45 MIN"
+        },
+        {
+          "date": "2027-01-16",
+          "week": 4,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-01-17",
+          "week": 4,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "長距離 LSD",
+          "summary": "28K @ 5:45–6:10 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "28 KM LSD @ 5:45–6:10 /km",
+                "全程練補給",
+                "後段 4K 可穩定到 5:35–5:45 /km（狀況好才做）"
+              ],
+              "note": "以穩定完課為優先。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 28
+        },
+        {
+          "date": "2027-01-18",
+          "week": 5,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2027-01-19",
+          "week": 5,
+          "category": "run",
+          "type": "輕鬆跑＋加速跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑＋加速跑",
+          "summary": "8K Easy + 4 × 100m strides",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "8 KM Easy @ 6:00–6:25 /km",
+                "4 × 100m strides，組間走 / 慢跑完整恢復"
+              ],
+              "note": "strides 是跑姿與步頻喚醒，不是衝刺。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 8
+        },
+        {
+          "date": "2027-01-20",
+          "week": 5,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-01-21",
+          "week": 5,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-01-22",
+          "week": 5,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day A｜下肢器械肌力",
+          "summary": "下肢器械 + 膝蓋友善進階 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day A｜下肢器械肌力",
+              "steps": [
+                "Leg Press 2–3 × 8–12（由輕到中等重量）",
+                "Leg Extension 2–3 × 8–12",
+                "Seated Leg Curl 2–3 × 8–12",
+                "Hip Thrust / 臀推機 2–3 × 8–12",
+                "Bulgarian Split Squat 2–3 × 8–10 / side（扶握、淺蹲可）",
+                "Standing Calf Raise 2–3 × 12–15"
+              ],
+              "note": "本週以下肢維持為主，總量約主課 60–70%，不要做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課本來就是室內器械課，可直接照主課表執行。"
+              ],
+              "note": "若當天無法到健身房，可改 Day C 的徒手 / 輕器材版本。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Leg Press 2 × 10（RPE 5–6）",
+                "Hamstring Curl 2 × 10",
+                "Hip Thrust 2 × 10",
+                "Calf Raise 2 × 12–15",
+                "伸展與 Mobility 8–10 分鐘"
+              ],
+              "note": "動作品質優先；若隔天上下樓疼痛增加，下一次立即減量。"
+            }
+          },
+          "duration": "45–60 MIN"
+        },
+        {
+          "date": "2027-01-23",
+          "week": 5,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-01-24",
+          "week": 5,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "長距離 LSD",
+          "summary": "24K @ 5:45–6:10 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "24 KM LSD @ 5:45–6:10 /km",
+                "每 40–45 分鐘練一次補給 / 補水",
+                "維持可對話強度，後段注意步頻與姿勢"
+              ],
+              "note": "正式進入長距離節奏。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 24
+        },
+        {
+          "date": "2027-01-25",
+          "week": 6,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2027-01-26",
+          "week": 6,
+          "category": "run",
+          "type": "節奏 / 穩定跑",
+          "shortLabel": "RUN",
+          "title": "節奏 / 穩定跑",
+          "summary": "2K Easy + 8K Tempo @ 5:20–5:35 + 2K Easy",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "2 KM Easy",
+                "8 KM Tempo @ 5:20–5:35 /km",
+                "2 KM Easy"
+              ],
+              "note": "以可控制的穩定強度完成。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 12
+        },
+        {
+          "date": "2027-01-27",
+          "week": 6,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-01-28",
+          "week": 6,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-01-29",
+          "week": 6,
+          "category": "strength",
+          "type": "STRENGTH",
+          "shortLabel": "STR",
+          "title": "Day C｜跑者專項肌力",
+          "summary": "單腳穩定 / 足踝 / 跑步經濟性 · 35–45 MIN",
+          "plans": {
+            "main": {
+              "title": "Day C｜跑者專項肌力",
+              "steps": [
+                "台階上步 2–3 × 8–10 / side",
+                "扶握單腳羅馬尼亞硬舉 2–3 × 8–10 / side",
+                "髖外展機 或 彈力帶側走 2–3 組",
+                "站姿提踵 2–3 × 12–15",
+                "脛前肌抬腳 2–3 × 12–15",
+                "Dead Bug 2 × 8–12 / side",
+                "Side Plank 2 × 30–45 秒 / side"
+              ],
+              "note": "重點是單腳穩定、足踝與跑步經濟性；不追求超大重量。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課可直接於室內完成，若沒有器材就用彈力帶、台階或徒手執行。"
+              ],
+              "note": "可搭配 5 分鐘足弓訓練。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Glute Bridge 2 × 12",
+                "台階上步 2 × 8 / side",
+                "Calf Raise 2 × 12",
+                "Short Foot 2 × 30 秒",
+                "Dead Bug 2 × 8 / side"
+              ],
+              "note": "保留穩定刺激，不讓整體疲勞繼續堆高。"
+            }
+          },
+          "duration": "35–45 MIN"
+        },
+        {
+          "date": "2027-01-30",
+          "week": 6,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-01-31",
+          "week": 6,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "專項長跑",
+          "summary": "30K：前 24K Easy，後 6K 5:35–5:45 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "前 24 KM Easy @ 5:45–6:10 /km",
+                "後 6 KM 穩定加速到 5:35–5:45 /km",
+                "補給維持每 40–45 分鐘一次"
+              ],
+              "note": "開始模擬全馬後段的節奏與補給。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 30
+        }
+      ]
+    },
+    {
+      "id": "phase3",
+      "label": "PHASE 3",
+      "name": "高峰整合期",
+      "color": "#ff9a2f",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-21",
+      "weeks": 3,
+      "weeklyRuns": 3,
+      "weeklyStrength": 2,
+      "workouts": [
+        {
+          "date": "2027-02-01",
+          "week": 7,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2027-02-02",
+          "week": 7,
+          "category": "run",
+          "type": "馬拉松配速跑",
+          "shortLabel": "RUN",
+          "title": "馬拉松配速跑",
+          "summary": "2K Easy + 10K MP @ 5:35–5:42 + 2K Easy",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "2 KM Easy",
+                "10 KM Marathon Pace @ 5:35–5:42 /km",
+                "2 KM Easy"
+              ],
+              "note": "把補給與配速思考放進去。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 14
+        },
+        {
+          "date": "2027-02-03",
+          "week": 7,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-02-04",
+          "week": 7,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-02-05",
+          "week": 7,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day A｜下肢器械肌力",
+          "summary": "下肢器械 + 膝蓋友善進階 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day A｜下肢器械肌力",
+              "steps": [
+                "Leg Press 2–3 × 8–12（由輕到中等重量）",
+                "Leg Extension 2–3 × 8–12",
+                "Seated Leg Curl 2–3 × 8–12",
+                "Hip Thrust / 臀推機 2–3 × 8–12",
+                "Bulgarian Split Squat 2–3 × 8–10 / side（扶握、淺蹲可）",
+                "Standing Calf Raise 2–3 × 12–15"
+              ],
+              "note": "本週以下肢維持為主，總量約主課 60–70%，不要做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課本來就是室內器械課，可直接照主課表執行。"
+              ],
+              "note": "若當天無法到健身房，可改 Day C 的徒手 / 輕器材版本。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Leg Press 2 × 10（RPE 5–6）",
+                "Hamstring Curl 2 × 10",
+                "Hip Thrust 2 × 10",
+                "Calf Raise 2 × 12–15",
+                "伸展與 Mobility 8–10 分鐘"
+              ],
+              "note": "動作品質優先；若隔天上下樓疼痛增加，下一次立即減量。"
+            }
+          },
+          "duration": "45–60 MIN"
+        },
+        {
+          "date": "2027-02-06",
+          "week": 7,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-07",
+          "week": 7,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "長距離 LSD",
+          "summary": "26K @ 5:45–6:10 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "26 KM LSD @ 5:45–6:10 /km",
+                "每 40–45 分鐘練一次補給",
+                "後段維持姿勢與步頻"
+              ],
+              "note": "把時間耐力往上拉。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 26
+        },
+        {
+          "date": "2027-02-08",
+          "week": 8,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "Day B｜上肢負重肌力",
+          "summary": "上肢推拉 + 核心抗旋轉 · 45–60 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "以器械為主、徒手為輔；RPE 6–8，保留 2–3 次餘力，不做到力竭。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "45–60 MIN",
+          "recovery": {
+            "title": "RECOVERY｜伸展 / Mobility / 恢復",
+            "steps": [
+              "Easy Bike / Walk 8–10 分鐘",
+              "肩胸、背部、髖部放鬆 5–8 分鐘",
+              "正常補水與進食"
+            ],
+            "note": "這堂以不影響週三課為原則。"
+          }
+        },
+        {
+          "date": "2027-02-09",
+          "week": 8,
+          "category": "run",
+          "type": "輕鬆跑＋加速跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑＋加速跑",
+          "summary": "8K Easy + 4 × 100m strides",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "8 KM Easy @ 6:00–6:25 /km",
+                "4 × 100m strides，組間走 / 慢跑完整恢復"
+              ],
+              "note": "strides 是跑姿與步頻喚醒，不是衝刺。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 8
+        },
+        {
+          "date": "2027-02-10",
+          "week": 8,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-02-11",
+          "week": 8,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-02-12",
+          "week": 8,
+          "category": "strength",
+          "type": "STRENGTH",
+          "shortLabel": "STR",
+          "title": "Day C｜跑者專項肌力",
+          "summary": "單腳穩定 / 足踝 / 跑步經濟性 · 35–45 MIN",
+          "plans": {
+            "main": {
+              "title": "Day C｜跑者專項肌力",
+              "steps": [
+                "台階上步 2–3 × 8–10 / side",
+                "扶握單腳羅馬尼亞硬舉 2–3 × 8–10 / side",
+                "髖外展機 或 彈力帶側走 2–3 組",
+                "站姿提踵 2–3 × 12–15",
+                "脛前肌抬腳 2–3 × 12–15",
+                "Dead Bug 2 × 8–12 / side",
+                "Side Plank 2 × 30–45 秒 / side"
+              ],
+              "note": "本週為高峰後期，下修總量約 20–30%，以穩定與足踝控制為主。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "本課可直接於室內完成，若沒有器材就用彈力帶、台階或徒手執行。"
+              ],
+              "note": "可搭配 5 分鐘足弓訓練。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Glute Bridge 2 × 12",
+                "台階上步 2 × 8 / side",
+                "Calf Raise 2 × 12",
+                "Short Foot 2 × 30 秒",
+                "Dead Bug 2 × 8 / side"
+              ],
+              "note": "保留穩定刺激，不讓整體疲勞繼續堆高。"
+            }
+          },
+          "duration": "35–45 MIN"
+        },
+        {
+          "date": "2027-02-13",
+          "week": 8,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-14",
+          "week": 8,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "高峰長跑",
+          "summary": "32K：前 24K Easy，後 8K 5:35–5:45 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "前 24 KM Easy @ 5:45–6:10 /km",
+                "後 8 KM 穩定維持 5:35–5:45 /km",
+                "完整模擬補給、鞋襪與裝備"
+              ],
+              "note": "這是最關鍵的一次長跑，完成品質比硬撐更重要。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 32
+        },
+        {
+          "date": "2027-02-15",
+          "week": 9,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "上肢維持｜減量版",
+          "summary": "上肢 + 核心維持 · 30–40 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "維持動作感與姿勢控制即可；減量期以 2 組、RPE 5–6 為主。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "30–40 MIN"
+        },
+        {
+          "date": "2027-02-16",
+          "week": 9,
+          "category": "run",
+          "type": "馬拉松配速喚醒",
+          "shortLabel": "RUN",
+          "title": "馬拉松配速喚醒",
+          "summary": "2K Easy + 6K MP @ 5:35–5:42 + 2K Easy",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "2 KM Easy",
+                "6 KM Marathon Pace @ 5:35–5:42 /km",
+                "2 KM Easy"
+              ],
+              "note": "減量期維持比賽節奏感即可。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 10
+        },
+        {
+          "date": "2027-02-17",
+          "week": 9,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜間歇 / 耐力",
+          "summary": "依教練課表（間歇為主、耐力為輔）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-02-18",
+          "week": 9,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-02-19",
+          "week": 9,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-20",
+          "week": 9,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-21",
+          "week": 9,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "減量長跑",
+          "summary": "22–24K @ 5:45–6:10 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "22–24 KM LSD @ 5:45–6:10 /km",
+                "補給照比賽策略練一次",
+                "全程輕鬆、不要加課"
+              ],
+              "note": "開始減量，但保留長距離感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 22
+        }
+      ]
+    },
+    {
+      "id": "phase4",
+      "label": "PHASE 4",
+      "name": "減量比賽期",
+      "color": "#29e0c9",
+      "startDate": "2027-02-22",
+      "endDate": "2027-03-07",
+      "weeks": 2,
+      "weeklyRuns": 3,
+      "weeklyStrength": 1,
+      "workouts": [
+        {
+          "date": "2027-02-22",
+          "week": 10,
+          "category": "gym",
+          "type": "GYM",
+          "shortLabel": "GYM",
+          "title": "上肢維持｜減量版",
+          "summary": "上肢 + 核心維持 · 30–40 MIN",
+          "plans": {
+            "main": {
+              "title": "Day B｜上肢負重肌力",
+              "steps": [
+                "Chest Press 2–3 × 8–12",
+                "Seated Row 2–3 × 8–12",
+                "Lat Pulldown 2–3 × 8–12",
+                "Shoulder Press 2 × 8–12",
+                "Face Pull 或 Reverse Fly 2 × 10–12",
+                "Farmer’s Walk 2–3 × 30–40 秒",
+                "Pallof Press 2 × 8–12 / side 或 Plank 2 × 30–40 秒"
+              ],
+              "note": "維持動作感與姿勢控制即可；減量期以 2 組、RPE 5–6 為主。"
+            },
+            "rain": {
+              "title": "室內 / 雨備",
+              "steps": [
+                "若可到健身房照主課表",
+                "若無法到 Gym：Push-up 3 × 8–12、Band Row 3 × 12、肩胛控制 2–3 組、Plank 2 組"
+              ],
+              "note": "上肢課本來就適合室內執行。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "上肢器械各 2 組",
+                "Farmer’s Walk 2 × 20–30 秒",
+                "核心 5–8 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "維持動作與張力即可，總量減少約 30–50%。"
+            }
+          },
+          "duration": "30–40 MIN"
+        },
+        {
+          "date": "2027-02-23",
+          "week": 10,
+          "category": "run",
+          "type": "輕鬆跑",
+          "shortLabel": "RUN",
+          "title": "輕鬆跑",
+          "summary": "6K @ 6:00–6:30 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "6 KM Easy @ 6:00–6:30 /km",
+                "跑後步行 5 分鐘",
+                "伸展 5–8 分鐘"
+              ],
+              "note": "讓雙腿保持流動感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 6
+        },
+        {
+          "date": "2027-02-24",
+          "week": 10,
+          "category": "class",
+          "type": "CLASS",
+          "shortLabel": "CLASS",
+          "title": "教練課｜短刺激喚醒",
+          "summary": "依教練課表（短間歇 / 喚醒）",
+          "plans": {
+            "main": {
+              "title": "教練課 / 跑班主課",
+              "steps": [
+                "依教練當日課表進行（間歇為主、耐力為輔）",
+                "先完整熱身 10–15 分鐘",
+                "課後慢跑 / 步行收操 10 分鐘",
+                "做小腿、臀部、髖部伸展 5–8 分鐘"
+              ],
+              "note": "週三以教練課為主，間歇為主、耐力為輔；若教練臨時調整內容，以現場安排為準。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機：10 分鐘熱身",
+                "做 4–6 組 3–5 分鐘中高強度段落，組間 2–3 分鐘 easy",
+                "或飛輪 45–60 分鐘，中段做 4–6 組節奏段"
+              ],
+              "note": "用跑步機或飛輪模擬教練課節奏刺激。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "Easy Run 30–40 分鐘，完全不做強度",
+                "或飛輪 Easy 25–35 分鐘",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "今天只保留跑感，不硬做品質課。"
+            }
+          },
+          "duration": "依教練課表"
+        },
+        {
+          "date": "2027-02-25",
+          "week": 10,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復日",
+          "summary": "散步 / 飛輪 / Mobility · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-26",
+          "week": 10,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-27",
+          "week": 10,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-02-28",
+          "week": 10,
+          "category": "run",
+          "type": "LSD",
+          "shortLabel": "LSD",
+          "title": "減量長跑",
+          "summary": "16K @ 5:50–6:20 /km",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "16 KM Easy @ 5:50–6:20 /km",
+                "可加入 4 × 20 秒放鬆加速（可選）",
+                "跑後完整恢復"
+              ],
+              "note": "比賽前一週，只求保持跑感。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "飛輪 80–120 分鐘 Easy–Steady",
+                "每 20 分鐘補水",
+                "結束後做核心 / 足弓 8–10 分鐘"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 60–90 分鐘或 10,000–14,000 步",
+                "可加輕負重背心，但以不改變步態為原則",
+                "Mobility 8–10 分鐘"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 16
+        },
+        {
+          "date": "2027-03-01",
+          "week": 11,
+          "category": "run",
+          "type": "賽前喚醒",
+          "shortLabel": "SHARP",
+          "title": "賽前喚醒",
+          "summary": "5K Easy + 4 × 100m strides",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "5 KM Easy @ 6:00–6:20 /km",
+                "4 × 100m strides，完全放鬆"
+              ],
+              "note": "目的只是喚醒，不是訓練。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 5
+        },
+        {
+          "date": "2027-03-02",
+          "week": 11,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復日",
+          "summary": "散步 / 飛輪 / Mobility · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-03-03",
+          "week": 11,
+          "category": "run",
+          "type": "SHARPENER",
+          "shortLabel": "SHARP",
+          "title": "賽前喚醒跑",
+          "summary": "3K Easy + 4 × 100m strides",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "3 KM Easy @ 6:00–6:20 /km",
+                "4 × 100m strides，完全放鬆",
+                "收操步行與伸展"
+              ],
+              "note": "週三只做喚醒，保留新鮮感進入比賽週末。"
+            },
+            "rain": {
+              "title": "雨備課表",
+              "steps": [
+                "跑步機完成相同時數或相同結構",
+                "或飛輪 35–60 分鐘，依主課強度安排段落",
+                "結束後做 8–10 分鐘核心或伸展"
+              ],
+              "note": "以安全、可執行為優先。"
+            },
+            "fatigue": {
+              "title": "疲勞備案",
+              "steps": [
+                "快走 30–50 分鐘或 6,000–9,000 步",
+                "Mobility 8–10 分鐘",
+                "若腿沉明顯，改 20–30 分鐘 very easy jog 也可"
+              ],
+              "note": "疲勞時保留活動量即可，不需要硬撐原課表。"
+            }
+          },
+          "distanceKm": 3
+        },
+        {
+          "date": "2027-03-04",
+          "week": 11,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "恢復 / 核心 / 足弓",
+          "summary": "恢復 + 核心 + 足弓 · 20–30 MIN",
+          "plans": {
+            "main": {
+              "title": "恢復版｜核心穩定＋足弓",
+              "steps": [
+                "輕鬆走路 10–20 分鐘或 Easy Bike 15–20 分鐘",
+                "Dead Bug 2 × 8–12 / side",
+                "Bird-Dog 2 × 8–12 / side",
+                "Pallof Press 2 × 8–12 / side",
+                "Short Foot 2 × 30–45 秒",
+                "Toe Spread 2 × 30–45 秒",
+                "Towel Curl 2 × 8–12",
+                "Single-Leg Balance 2 × 30–45 秒 / side"
+              ],
+              "note": "以恢復、啟動與穩定為主，時間約 20–30 分鐘。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "照主課表執行即可。"
+              ],
+              "note": "恢復課本來就適合室內。"
+            },
+            "fatigue": {
+              "title": "最小完成版",
+              "steps": [
+                "散步 10 分鐘",
+                "Dead Bug 2 × 8 / side",
+                "Short Foot 2 × 30 秒",
+                "早點休息"
+              ],
+              "note": "今天很累時，只保留最基本恢復刺激即可。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-03-05",
+          "week": 11,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "賽前準備",
+          "summary": "裝備檢查 / 短走路 / 提早休息",
+          "plans": {
+            "main": {
+              "title": "主課表",
+              "steps": [
+                "檢查比賽裝備、號碼布、補給",
+                "散步 10–20 分鐘促進循環",
+                "提早休息、正常補水與進食"
+              ],
+              "note": "不再做負重或多餘訓練。"
+            },
+            "rain": {
+              "title": "室內版本",
+              "steps": [
+                "同主課表即可"
+              ],
+              "note": "保持簡單。"
+            },
+            "fatigue": {
+              "title": "疲勞版",
+              "steps": [
+                "完全休息",
+                "補水、睡眠、放鬆"
+              ],
+              "note": "比賽週恢復優先。"
+            }
+          },
+          "duration": "20–30 MIN"
+        },
+        {
+          "date": "2027-03-06",
+          "week": 11,
+          "category": "recovery",
+          "type": "RECOVERY",
+          "shortLabel": "REC",
+          "title": "完全休息",
+          "summary": "休息 / 補水 / 伸展",
+          "plans": {
+            "main": {
+              "title": "休息",
+              "steps": [
+                "完全休息",
+                "補水、補充碳水與蛋白質",
+                "簡單伸展或散步 10 分鐘（可選）"
+              ],
+              "note": "明天比賽，今天不額外增加疲勞。"
+            },
+            "rain": {
+              "title": "休息",
+              "steps": [
+                "同主課表即可"
+              ],
+              "note": "休息就是最好的準備。"
+            },
+            "fatigue": {
+              "title": "休息",
+              "steps": [
+                "同主課表即可"
+              ],
+              "note": "今天就是要恢復。"
+            }
+          },
+          "duration": "REST"
+        },
+        {
+          "date": "2027-03-07",
+          "week": 11,
+          "category": "run",
+          "type": "RACE",
+          "shortLabel": "RACE",
+          "title": "東京馬拉松 2027",
+          "summary": "Tokyo Marathon 42.195K",
+          "plans": {
+            "main": {
+              "title": "比賽日",
+              "steps": [
+                "依目標配速計畫出發",
+                "前段保守、中段穩定、30K 後專注補給與步頻",
+                "享受比賽、穩定完賽 / 破四挑戰"
+              ],
+              "note": "祝你東京順利！"
+            },
+            "rain": {
+              "title": "比賽日",
+              "steps": [
+                "依目標配速計畫出發",
+                "前段保守、中段穩定、30K 後專注補給與步頻",
+                "享受比賽、穩定完賽 / 破四挑戰"
+              ],
+              "note": "依當天天氣調整衣著與補給。"
+            },
+            "fatigue": {
+              "title": "比賽日",
+              "steps": [
+                "依目標配速計畫出發",
+                "前段保守、中段穩定、30K 後專注補給與步頻",
+                "享受比賽、穩定完賽 / 破四挑戰"
+              ],
+              "note": "若身體有異常不適，健康優先。"
+            }
+          },
+          "distanceKm": 42.195
+        }
+      ]
+    }
+  ],
+  "raceInfo": {
+    "goalTitle": "SUB 4 破四目標",
+    "targetTime": "3:58:30",
+    "averagePace": "5:39 /km",
+    "halfTarget": "Half 約 1:59:15 內",
+    "marathonPaceRange": "5:37–5:41 /km",
+    "splits": [
+      {
+        "point": "5K",
+        "time": "0:28:15"
+      },
+      {
+        "point": "10K",
+        "time": "0:56:30"
+      },
+      {
+        "point": "15K",
+        "time": "1:24:45"
+      },
+      {
+        "point": "20K",
+        "time": "1:53:00"
+      },
+      {
+        "point": "Half",
+        "time": "1:59:15"
+      },
+      {
+        "point": "25K",
+        "time": "2:21:15"
+      },
+      {
+        "point": "30K",
+        "time": "2:49:30"
+      },
+      {
+        "point": "35K",
+        "time": "3:17:45"
+      },
+      {
+        "point": "40K",
+        "time": "3:46:00"
+      },
+      {
+        "point": "Finish",
+        "time": "3:58:30"
+      }
+    ],
+    "strategyBlocks": [
+      {
+        "label": "0–5K",
+        "pace": "5:42–5:45 /km",
+        "note": "起跑擁擠、前段略下坡，務必保守。"
+      },
+      {
+        "label": "5–25K",
+        "pace": "5:37–5:40 /km",
+        "note": "進入巡航節奏，不搶快。"
+      },
+      {
+        "label": "25–35K",
+        "pace": "5:38–5:42 /km",
+        "note": "專注補給與步頻，維持經濟性。"
+      },
+      {
+        "label": "35–42.2K",
+        "pace": "盡量守在 5:40–5:45 /km",
+        "note": "接受體感變辛苦，但不要爆掉。"
+      }
+    ],
+    "fueling": [
+      "起跑前 10–15 分鐘可先補一包膠或幾口運動飲料。",
+      "比賽中約每 35–40 分鐘補一次膠；喝水站以少量多次為主。",
+      "若天氣偏冷，前半仍要主動喝水，不要等口渴才補。",
+      "30K 後優先守配速與步頻，補給節奏不要亂。"
+    ],
+    "raceWeekChecklist": [
+      "賽前 2–3 天正常增加碳水，避免暴飲暴食。",
+      "賽前 1 天不再做重訓；以散步、伸展、補水為主。",
+      "號碼布、晶片、裝備、補給、凡士林 / 防磨用品前一晚先整理好。",
+      "比賽日以穩定、保守、可持續的節奏出發。"
+    ]
+  },
+  "courseInfo": {
+    "overview": {
+      "start": "東京都廳（Tokyo Metropolitan Government Bldg. No.1）",
+      "finish": "行幸通り終點 / Wadakura-Gate intersection",
+      "profile": "前段略有下坡，中段大致平坦，35–38K 田町折返後回到日比谷，屬相對高速但後段需要耐心的賽道。"
+    },
+    "highlights": [
+      {
+        "km": "0–5K",
+        "title": "新宿出發",
+        "detail": "從東京都廳起跑，前段容易因氣氛與微下坡而過快。"
+      },
+      {
+        "km": "5–10K",
+        "title": "飯田橋 → 神保町 → 秋葉原",
+        "detail": "節奏容易變快，適合穩定呼吸、守住配速。"
+      },
+      {
+        "km": "10–15K",
+        "title": "上野廣小路折返 → 日本橋",
+        "detail": "第一個長折返後回到市區，專心在配速與姿勢。"
+      },
+      {
+        "km": "15–21K",
+        "title": "藏前 / 淺草周邊 → 兩國",
+        "detail": "群眾熱烈，注意不要被氣氛拉快。"
+      },
+      {
+        "km": "21–24K",
+        "title": "清澄白河 / 富岡八幡宮折返",
+        "detail": "進入後半，開始穩定補給。"
+      },
+      {
+        "km": "24–30K",
+        "title": "門前仲町 → 人形町 / 明治座",
+        "detail": "相對平穩，是維持效率的重要路段。"
+      },
+      {
+        "km": "30–35K",
+        "title": "日本橋 → 銀座 → 日比谷",
+        "detail": "心理上進入關鍵期，守住步頻與補給。"
+      },
+      {
+        "km": "35–38K",
+        "title": "芝公園 → 田町折返",
+        "detail": "晚段折返最考驗耐性，盡量不掉出目標節奏。"
+      },
+      {
+        "km": "38–42.2K",
+        "title": "日比谷 → 行幸通り終點",
+        "detail": "回到市中心後專注維持動作，穩穩帶回終點。"
+      }
+    ],
+    "officialMarkers": [
+      "10.6K：上野廣小路折返（Turning point of Uenohirokoji）",
+      "21.0975K：Half 附近在兩國一帶",
+      "23.95K：富岡八幡宮折返（Turning point of Tomioka Hachimangu）",
+      "37.5K：田町站折返（Turning point of Tamachi Station）",
+      "42.195K：Wadakura-Gate intersection 終點"
+    ],
+    "tips": [
+      "東京馬前半很容易太興奮，真正的比賽從 30K 後才開始。",
+      "賽道整體平坦，但多個折返會打斷節奏，轉彎前先穩住步頻。",
+      "35K 後若感到卡住，先檢查補給、肩膀放鬆與步頻，不要先怪腿沒力。",
+      "把 0–10K、10–25K、25–35K、35K 後分段看，心理負擔會比較小。"
+    ]
+  }
+}

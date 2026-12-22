@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E6ECF4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .jp { font-family: Arial, 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; }
+      .small { font-size: 15px; fill: #667085; }
+      .label { font-size: 17px; fill: #2B3442; font-weight: 700; }
+      .district { font-size: 18px; fill: #7B8699; font-weight: 700; }
+      .marker { font-size: 14px; fill: #fff; font-weight: 700; }
+      .poi { font-size: 13px; fill: #35506D; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- soft district zones -->
+  <rect x="40" y="120" width="1120" height="720" rx="28" fill="#F8FAFC" stroke="#D6DCE6"/>
+  <path d="M570 160C640 175 700 210 740 270C780 330 780 380 760 430C740 480 700 520 660 560C620 600 620 660 660 700L500 760L360 740L260 610L240 450L300 270L420 180Z" fill="#E7F0D8" opacity="0.85"/>
+  <path d="M840 150C950 190 1040 260 1090 350L1100 660L890 720L780 640L740 550L760 460L840 380L930 340L980 250L950 170Z" fill="#E6EEF9" opacity="0.9"/>
+  <path d="M710 540L1130 540L1130 810L770 810L720 690Z" fill="#DBEEF9" opacity="0.95"/>
+  <path d="M70 130L280 130L280 500L60 500Z" fill="#E7EBF3" opacity="0.8"/>
+  <path d="M280 650L700 650L720 820L240 820Z" fill="#F3E3E6" opacity="0.75"/>
+
+  <!-- water -->
+  <path d="M1030 110C1060 170 1075 235 1080 290C1086 360 1070 470 1038 590C1007 705 1025 780 1045 840" stroke="#8FCBFF" stroke-width="18" opacity="0.7"/>
+  <path d="M930 300C950 360 955 450 945 520C938 567 925 620 905 680" stroke="#8FCBFF" stroke-width="12" opacity="0.6"/>
+  <path d="M858 580C840 630 832 685 840 735" stroke="#8FCBFF" stroke-width="12" opacity="0.55"/>
+
+  <!-- rail / roads -->
+  <g stroke="#2D3138" stroke-width="5" stroke-linecap="round" opacity="0.95">
+    <path d="M95 210L120 240L150 260L188 285L255 288L325 286L405 288L465 287L520 286"/>
+    <path d="M535 287L595 286L655 286L700 286L760 288L820 290L875 292L930 293"/>
+    <path d="M950 290L965 330L963 380L962 420L960 470L958 520L957 570L955 620L954 670"/>
+    <path d="M930 670L884 670L835 670L785 670L742 670L706 650"/>
+    <path d="M680 620L680 575L682 530L686 485L690 440L695 395L700 350L700 286"/>
+    <path d="M275 285L275 360L275 450L275 560L275 655"/>
+    <path d="M465 286L445 245L435 205"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="2" opacity="0.6">
+    <path d="M95 210L120 240L150 260L188 285L255 288L325 286L405 288L465 287L520 286"/>
+    <path d="M535 287L595 286L655 286L700 286L760 288L820 290L875 292L930 293"/>
+    <path d="M950 290L965 330L963 380L962 420L960 470L958 520L957 570L955 620L954 670"/>
+    <path d="M930 670L884 670L835 670L785 670L742 670L706 650"/>
+    <path d="M680 620L680 575L682 530L686 485L690 440L695 395L700 350L700 286"/>
+    <path d="M275 285L275 360L275 450L275 560L275 655"/>
+    <path d="M465 286L445 245L435 205"/>
+  </g>
+
+  <!-- title -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="42" width="462" height="76" rx="16" fill="#F9FBFF" stroke="#D4DCE8"/>
+  </g>
+  <text x="92" y="90" class="jp" font-size="40" font-weight="800" fill="#C9893A">賽道地圖</text>
+  <text x="590" y="84" class="jp small">依東京馬官方公開路線整理的簡化示意圖（非精確比例地圖）</text>
+
+  <!-- district labels -->
+  <text x="205" y="310" class="jp district">新宿區</text>
+  <text x="520" y="430" class="jp district">千代田區</text>
+  <text x="905" y="432" class="jp district">台東區 / 墨田區</text>
+  <text x="914" y="715" class="jp district">江東區</text>
+  <text x="785" y="705" class="jp district">中央區 / 港區</text>
+
+  <!-- landmark simplified icons -->
+  <g opacity="0.95">
+    <rect x="105" y="205" width="38" height="72" fill="#9EA8B6" stroke="#6B7280"/>
+    <rect x="148" y="190" width="24" height="87" fill="#9EA8B6" stroke="#6B7280"/>
+    <text x="92" y="300" class="jp poi">東京都廳</text>
+    <path d="M1080 120L1102 250H1058L1080 120Z" fill="#9AA4B3" stroke="#6B7280"/>
+    <text x="1036" y="268" class="jp poi">TOKYO</text><text x="1031" y="286" class="jp poi">SKYTREE</text>
+    <path d="M838 665L870 562L902 665Z" fill="#C94A4A" stroke="#7B2D2D"/>
+    <rect x="863" y="665" width="14" height="54" fill="#C94A4A" stroke="#7B2D2D"/>
+    <text x="824" y="738" class="jp poi">東京塔</text>
+  </g>
+
+  <!-- official route shape: yellow support + pink route -->
+  <path d="M120 272
+           L120 236 L132 236 L132 272
+           C132 286 145 296 160 296
+           L245 296 L302 294 L360 293 L425 292 L485 292
+           C515 292 545 279 563 257
+           L610 202
+           C625 185 650 177 671 182
+           L760 201
+           C785 206 804 225 809 250
+           L817 289
+           C821 307 836 321 854 324
+           L889 329
+           C912 332 932 348 940 370
+           L953 405
+           C961 427 981 442 1004 445
+           L1030 449
+           C1049 452 1065 467 1068 487
+           L1072 521
+           C1075 541 1067 562 1050 573
+           L1013 597
+           C998 607 989 624 989 642
+           L990 670
+           C991 694 974 715 951 719
+           L902 728
+           C879 732 857 721 848 699
+           L836 671
+           C829 653 812 641 793 638
+           L748 633
+           C726 630 707 612 705 590
+           L699 532
+           C697 508 681 489 657 486
+           L624 482
+           C602 479 585 461 582 439
+           L578 407
+           C575 386 559 370 538 367
+           L505 362
+           C484 359 468 343 463 323
+           L455 294
+           M699 532
+           L737 523 L793 516 L847 507 L903 497
+           M703 586
+           L739 582 L784 578 L837 573 L889 569
+           M706 634
+           L750 652 L794 673 L831 699
+           M889 569
+           L851 619 L820 667
+           M738 523
+           L781 454 L817 401
+           M903 497
+           L901 568"
+        stroke="#D8B247" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M120 272
+           L120 236 L132 236 L132 272
+           C132 286 145 296 160 296
+           L245 296 L302 294 L360 293 L425 292 L485 292
+           C515 292 545 279 563 257
+           L610 202
+           C625 185 650 177 671 182
+           L760 201
+           C785 206 804 225 809 250
+           L817 289
+           C821 307 836 321 854 324
+           L889 329
+           C912 332 932 348 940 370
+           L953 405
+           C961 427 981 442 1004 445
+           L1030 449
+           C1049 452 1065 467 1068 487
+           L1072 521
+           C1075 541 1067 562 1050 573
+           L1013 597
+           C998 607 989 624 989 642
+           L990 670
+           C991 694 974 715 951 719
+           L902 728
+           C879 732 857 721 848 699
+           L836 671
+           C829 653 812 641 793 638
+           L748 633
+           C726 630 707 612 705 590
+           L699 532
+           C697 508 681 489 657 486
+           L624 482
+           C602 479 585 461 582 439
+           L578 407
+           C575 386 559 370 538 367
+           L505 362
+           C484 359 468 343 463 323
+           L455 294
+           M699 532
+           L737 523 L793 516 L847 507 L903 497
+           M703 586
+           L739 582 L784 578 L837 573 L889 569
+           M706 634
+           L750 652 L794 673 L831 699
+           M889 569
+           L851 619 L820 667
+           M738 523
+           L781 454 L817 401
+           M903 497
+           L901 568"
+        stroke="#E73C8E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- arrows -->
+  <g fill="#4E6F92" opacity="0.85">
+    <path d="M507 286L540 300L507 314L516 301Z"/>
+    <path d="M936 349L952 383L924 379L934 370Z"/>
+    <path d="M942 617L963 591L971 621L958 617Z"/>
+    <path d="M785 666L765 641L795 638L788 651Z"/>
+  </g>
+
+  <!-- Start / finish banners -->
+  <g filter="url(#shadow)">
+    <path d="M84 290H192L215 310L192 330H84Z" fill="#D62E76"/>
+    <text x="98" y="315" class="jp" font-size="22" font-weight="800" fill="#fff">START</text>
+    <text x="98" y="336" class="jp" font-size="15" font-weight="700" fill="#FFE3EF">東京都廳</text>
+
+    <path d="M586 454H722L745 474L722 494H586Z" fill="#D62E76"/>
+    <text x="600" y="479" class="jp" font-size="22" font-weight="800" fill="#fff">FINISH</text>
+    <text x="600" y="500" class="jp" font-size="15" font-weight="700" fill="#FFE3EF">東京駅前・行幸通り</text>
+  </g>
+
+  <!-- official key markers -->
+  <g class="jp">
+    <g transform="translate(458 262)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">5</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(814 286)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">10</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(897 497)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">15</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(1006 446)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">20</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(1028 572)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">25</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(913 523)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">30</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(895 641)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">35</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(784 660)"><circle r="19" fill="#264B72"/><text class="marker" text-anchor="middle" x="0" y="-2">40</text><text class="marker" text-anchor="middle" x="0" y="14">km</text></g>
+    <g transform="translate(957 444)"><circle r="20" fill="#4B4E70"/><text class="marker" text-anchor="middle" x="0" y="-2">Half</text><text class="marker" text-anchor="middle" x="0" y="14">中間點</text></g>
+  </g>
+
+  <!-- official point notes -->
+  <g class="jp">
+    <rect x="786" y="219" width="128" height="44" rx="12" fill="#5B9BD5" opacity="0.95"/>
+    <text x="850" y="247" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">上野廣小路</text>
+
+    <rect x="904" y="734" width="160" height="44" rx="12" fill="#5B9BD5" opacity="0.95"/>
+    <text x="984" y="762" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">田町站折返 37.5K</text>
+
+    <rect x="874" y="602" width="136" height="44" rx="12" fill="#F0B52B" opacity="0.96"/>
+    <text x="942" y="630" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">23.95K 富岡八幡宮</text>
+  </g>
+
+  <!-- footer legend -->
+  <g filter="url(#shadow)">
+    <rect x="84" y="762" width="1032" height="96" rx="18" fill="#F9FBFF" stroke="#D6DCE6"/>
+  </g>
+  <line x1="120" y1="798" x2="220" y2="798" stroke="#E73C8E" stroke-width="8" stroke-linecap="round"/>
+  <line x1="120" y1="822" x2="220" y2="822" stroke="#D8B247" stroke-width="8" stroke-linecap="round"/>
+  <text x="240" y="804" class="jp label">馬拉松主路線</text>
+  <text x="240" y="828" class="jp small">金色外框 + 粉色主線，讓路線層次更清楚</text>
+  <text x="602" y="804" class="jp label">路線提醒</text>
+  <text x="602" y="828" class="jp small">前段容易太快 · 中段較好巡航 · 35K 後田町折返最考驗耐性</text>
+</svg>
