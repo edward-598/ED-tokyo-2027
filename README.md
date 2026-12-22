@@ -1,13 +1,15 @@
-# Tokyo 2027 V1.4.6：3D 可見性修正版
+# Tokyo 2027 V1.4.7｜上野御徒町站 3D 進站導引
 
-- 在交通頁首頁增加「開啟上野御徒町站 3D 模型」捷徑。
-- 3D 模型仍在 3/7 飯店前往起點的區塊。
-- 把 3D 渲染程式合併到 `js/app.js`，不再需要單獨上傳 `js/station3d.js`。
-- 如果腳本初始化失敗會顯示錯誤提示，而不是安靜失敗。
-- 更新 Service Worker 快取版本。
-- 保留本機訓練及交通勾選儲存鍵，沒有重置流程。
+- 保留 V1.4.6 可旋轉、縮放及分層的 3D Canvas 模型。
+- 站體示意增加兩個改札方向、A6 電梯入口，以及 1／2 號月台標示。
+- 新增一般進站／電梯優先兩種導引線；可隨時切換。
+- 比賽方向明示：上野御徒町 E09 → 1 號月台 → 飯田橋／都廳前方向。
+- 不更動既有訓練紀錄和交通清單的 localStorage key。
+- 仍是概念圖，不能作為精確室內導航。
 
-## 更新指引
-解壓縮後上傳**檔案內容**到 GitHub Pages 所使用的 repo 根目錄，覆蓋同名檔案。確認 `index.html`、`js/app.js`、`css/styles.css`、`sw.js` 都更新。
+## 官方查證來源
+https://www.kotsu.metro.tokyo.jp/subway/stations/ueno-okachimachi.html
+https://www.kotsu.metro.tokyo.jp/initiatives/accessibility/subway/kanren/pdf/barrierfree_guide.pdf
 
-3D 為示意模型，並非官方站體精確配置。
+## GitHub Pages 更新
+將壓縮檔內 tokyo-2027-v1.4.7 資料夾中的內容上傳至 GitHub Pages Repository 根目錄，覆蓋原有檔案。保持原網站網址；不要清除瀏覽器網站資料或按 Reset。

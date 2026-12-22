@@ -1,5 +1,5 @@
 /* ===============================================================
-  TOKYO 2027 - 站體 3D 示意 V1.4.6
+  TOKYO 2027 - 站體 3D 動線示意 V1.4.7
   純 Canvas 透視投影渲染：不依賴外部 CDN，離線 PWA 也能使用。
   地面／大廳／月台採概念模型，不是精確建築圖或導航依據。
   觸控：單指旋轉、雙指縮放。滑鼠：拖曳旋轉、滾輪縮放。
@@ -10,7 +10,7 @@
     canvas.dataset.modelReady='1';
     const ctx=canvas.getContext('2d');
     if (!ctx) return;
-    const state={yaw:-0.66, pitch:0.55, zoom:1, pointerX:0,pointerY:0,dragging:false,lastPinch:0,layer:'all'};
+    const state={yaw:-0.66, pitch:0.55, zoom:1, pointerX:0,pointerY:0,dragging:false,lastPinch:0,layer:'all',route:'normal'};
     const palette={ground:'#384658',concourse:'#273B52',platform:'#283F48',pink:'#F6AECF',blue:'#6CCEEA',orange:'#F9CD84',wall:'#56718B',dark:'#0B1724',white:'#DCE9F4'};
     const faces=[];
     const links=[];
@@ -33,6 +33,10 @@
         cube(-222,100,-96,90,85,72,'#64788D');
         cube(-222,184,-96,90,5,72,palette.white);
         cube(-195,190,-88,52,13,46,palette.blue);
+        // A6 出入口：官方提供電梯動線；幾何位置為概念排版
+        cube(110,100,-74,54,88,60,'#62798B');
+        cube(112,190,-74,50,7,60,palette.white);
+        cube(121,201,-65,32,11,40,'#91DEAA');
         cube(-124,98,-80,122,9,70,'#324658');
         cube(-95,108,-65,52,9,42,palette.pink);
       }
@@ -44,6 +48,9 @@
         cube(-80,-12,-15,98,12,54,'#456078');
         cube(38,-12,-20,112,12,55,'#456078');
         cube(-180,-18,-112,35,31,13,palette.pink);
+        // 兩個改札方向的概念標記，非實際水平比例配置
+        cube(-165,-7,70,125,8,20,'#4E7291');
+        cube(60,-7,70,125,8,20,'#4E7291');
       }
       if(state.layer==='all'||state.layer==='platform'){
         cube(-210,-164,-92,420,15,184,palette.platform,.95);
@@ -55,11 +62,19 @@
         cube(-205,-91,-76,404,5,42,'#C7D4DF');
         for(let x=-186;x<186;x+=70) cube(x,-126,-77,51,22,3,'#245476');
         cube(-167,-144,62,54,8,20,'#4E9DB6');
+        // 1 / 2 號月台方向區隔；藍色突出往飯田橋、都廳前的 1 號月台
+        cube(-190,-139,64,374,3,16,'#70D7F0');
+        cube(-190,-139,-86,374,3,10,'#77869A');
       }
+      // 行走路線及電梯路線用相異顏色標示。箭頭位置為概念動線，非站體實測路線。
       if(state.layer==='all'){
-        // directional bands connecting schematic layers, not actual staircase positions
-        path([[-90,101,-50],[-75,42,-50],[-58,-14,-50]],palette.pink,6);
-        path([[-58,-16,-45],[-38,-75,-45],[0,-142,-45]],palette.blue,6);
+        if(state.route==='normal'){
+          path([[-90,101,-50],[-75,42,-50],[-58,-14,-50]],palette.pink,8);
+          path([[-58,-16,-45],[-38,-75,-45],[0,-142,69]],palette.blue,8);
+        } else {
+          path([[137,194,-48],[137,101,-48],[137,-6,-48]],'#91DEAA',9,true);
+          path([[137,-8,-48],[105,-56,-22],[74,-142,69]],'#91DEAA',9,true);
+        }
       }
     }
 
@@ -109,9 +124,12 @@
         line.points.forEach((p,i)=>{const pr=project(p,W,H); i?ctx.lineTo(pr.x,pr.y):ctx.moveTo(pr.x,pr.y);});ctx.stroke();ctx.setLineDash([]);
       }
       const labels=[
-        {pt:[-168,205,-80],label:'地面入口（示意）',color:palette.pink,layer:'ground'},
-        {pt:[115,18,18],label:'地下大廳・改札',color:palette.white,layer:'concourse'},
-        {pt:[50,-147,55],label:'大江戶線 E09・1 號月台',color:palette.blue,layer:'platform'},
+        {pt:[-168,205,-80],label:'地面出入口（示意）',color:palette.pink,layer:'ground'},
+        {pt:[138,207,-50],label:'A6 電梯出入口',color:'#91DEAA',layer:'ground'},
+        {pt:[-119,20,75],label:'不忍池方向改札',color:palette.white,layer:'concourse'},
+        {pt:[116,20,75],label:'JR 御徒町方向改札',color:'#91DEAA',layer:'concourse'},
+        {pt:[50,-146,86],label:'1 號月台 → 飯田橋／都廳前',color:palette.blue,layer:'platform'},
+        {pt:[30,-146,-90],label:'2 號月台 → 兩國方向',color:palette.white,layer:'platform'},
       ];
       labels.forEach(l=>{if(state.layer!=='all'&&l.layer!==state.layer)return;const p=project(l.pt,W,H);roundedLabel(l.label,p.x,p.y,l.color,W<460?11:13);});
       ctx.fillStyle='rgba(222,232,240,.70)';ctx.font='11px system-ui, sans-serif';ctx.fillText('手指拖曳旋轉 · 雙指／滾輪縮放',15,H-13);
@@ -135,6 +153,17 @@
     root?.querySelectorAll('[data-station-layer]').forEach(btn=>btn.addEventListener('click',()=>{
       state.layer=btn.dataset.stationLayer;
       root.querySelectorAll('[data-station-layer]').forEach(b=>b.classList.toggle('active',b===btn));draw();
+    }));
+    root?.querySelectorAll('[data-station-route]').forEach(btn=>btn.addEventListener('click',()=>{
+      state.route=btn.dataset.stationRoute;
+      state.layer='all';
+      root.querySelectorAll('[data-station-layer]').forEach(b=>b.classList.toggle('active',b.dataset.stationLayer==='all'));
+      root.querySelectorAll('[data-station-route]').forEach(b=>b.classList.toggle('active',b===btn));
+      const status=root.querySelector('[data-station-route-text]');
+      if(status) status.textContent=state.route==='normal'
+        ? '一般進站：尋找都營大江戶線改札 → 前往 1 號月台（飯田橋／都廳前方向）。'
+        : '電梯優先：A6 出入口 → JR 御徒町站方向改札 → 月台電梯 → 1 號月台。';
+      draw();
     }));
     if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(()=>draw());observer.observe(canvas);canvas._stationObserver=observer;}
     window.requestAnimationFrame(draw);
@@ -1476,8 +1505,20 @@ const App = {
               <button type="button" data-station-layer="concourse">地下大廳</button>
               <button type="button" data-station-layer="platform">月台</button>
             </div>
-            <p class="station3d-caption">這是說明地下車站層次與進站流程的概念模型，並非按實際尺寸、走道、樓梯或出口方位建造。比賽日進站後認明「都營大江戶線 E09 → 1 號月台，往飯田橋／都廳前」。</p>
-            <a href="https://www.kotsu.metro.tokyo.jp/eng/subway_stations/ueno-okachimachi.html" target="_blank" rel="noopener noreferrer" class="station3d-official">查看都營交通局官方車站圖 ↗</a>
+            <div class="station3d-guide-head"><strong>比賽日進站路線</strong><small>點選切換 3D 導引線</small></div>
+            <div class="station3d-actions" role="group" aria-label="進站路線">
+              <button type="button" class="active" data-station-route="normal">一般進站</button>
+              <button type="button" data-station-route="lift">電梯優先（A6）</button>
+            </div>
+            <p class="station3d-route-text" data-station-route-text>一般進站：尋找都營大江戶線改札 → 前往 1 號月台（飯田橋／都廳前方向）。</p>
+            <div class="station3d-keyfacts">
+              <span><b>車站</b> E09 上野御徒町</span>
+              <span><b>搭乘</b> 1 號月台</span>
+              <span><b>方向</b> 飯田橋／都廳前</span>
+              <span><b>無障礙</b> A6 ↔ JR 御徒町方向改札 ↔ 月台</span>
+            </div>
+            <p class="station3d-caption">3D 為「站體分層＋動線概念圖」，不是依實際尺寸建造，也不代表改札、樓梯或走道的精確位置。A6 電梯與改札／月台關係依東京都交通局無障礙資料整理；請以現場指標為準。</p>
+            <a href="https://www.kotsu.metro.tokyo.jp/subway/stations/ueno-okachimachi.html" target="_blank" rel="noopener noreferrer" class="station3d-official">查看都營交通局官方車站圖 ↗</a>
           </div>` : ""}
           <a class="transit-map-link" target="_blank" rel="noopener noreferrer" href="${maps[key]}">開啟 Google Maps 交通路線 ↗</a>
           <div class="transit-check-head"><div><strong>攜帶文件／物品清單</strong><span>勾選將保留在這台裝置</span></div><span data-transit-progress="${key}">${checkedCount}/${section.checks.length}</span></div>
@@ -1520,7 +1561,7 @@ const App = {
       } catch (error) {
         console.error("3D 模型載入失敗", error);
         const box = stationCanvas.closest(".station3d");
-        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.4.6 已更新。</p>');
+        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.4.7 已更新。</p>');
       }
     }
     app.querySelectorAll('a[href="#station3dSection"]').forEach(link => link.addEventListener("click", event => {
