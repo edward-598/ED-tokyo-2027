@@ -1018,3 +1018,12 @@ h3 { font-size: 1rem; margin-bottom: 8px; }
 .streetview-arrow { font-size:1.05em; font-weight:900; }
 .timeline-body .streetview-meta { margin:7px 0 0; font-size:.77rem; line-height:1.55; color:#f8a6d0; }
 .streetview-disclaimer { margin:10px 3px 20px; font-size:.78rem; line-height:1.7; color:#aeb5c2; }
+
+.station3d-focus-text{border-left-color:#F6AECF;}
+.station3d-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 14px;}
+.station3d-step{font:inherit;text-align:left;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(255,255,255,.04);padding:12px 12px 11px;color:#E7F3F8;min-height:88px;}
+.station3d-step b{display:block;font-size:.68rem;letter-spacing:.08em;color:#82DBED;margin-bottom:6px;}
+.station3d-step span{display:block;font-weight:800;font-size:.87rem;margin-bottom:4px;}
+.station3d-step small{display:block;color:#A9C2D1;line-height:1.45;font-size:.73rem;}
+.station3d-step.active{border-color:rgba(130,219,237,.8);background:rgba(130,219,237,.10);box-shadow:0 0 0 1px rgba(130,219,237,.20) inset;}
+@media(max-width:560px){.station3d-steps{grid-template-columns:1fr;}}
