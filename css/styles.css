@@ -1027,3 +1027,9 @@ h3 { font-size: 1rem; margin-bottom: 8px; }
 .station3d-step small{display:block;color:#A9C2D1;line-height:1.45;font-size:.73rem;}
 .station3d-step.active{border-color:rgba(130,219,237,.8);background:rgba(130,219,237,.10);box-shadow:0 0 0 1px rgba(130,219,237,.20) inset;}
 @media(max-width:560px){.station3d-steps{grid-template-columns:1fr;}}
+
+/* V1.5.2: diagnostic */
+.station3d-status{display:inline-flex;align-items:center;min-height:25px;padding:4px 10px;margin:0 0 10px;border:1px solid rgba(130,219,237,.35);border-radius:999px;background:rgba(130,219,237,.07);color:#B5E7F1;font-size:.72rem;}
+.station3d-status[data-ready="yes"]{border-color:rgba(145,222,170,.55);color:#A9E8BE;}
+
+.release-tag{display:inline-block;font-size:.65rem;color:#8F9CAA;letter-spacing:.08em;margin-top:3px;}

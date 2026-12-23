@@ -200,6 +200,9 @@
     root?.querySelectorAll('[data-station-focus]').forEach(btn=>btn.addEventListener('click',()=>setFocus(root, btn.dataset.stationFocus)));
     if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(()=>draw());observer.observe(canvas);canvas._stationObserver=observer;}
     updateStatus(root);
+    const statusBadge=root?.querySelector('[data-station-status]');
+    if(statusBadge){statusBadge.textContent='控制器已啟動 · V1.5.2';statusBadge.dataset.ready='yes';}
+    canvas._stationFocus=(key)=>setFocus(root,key);
     window.requestAnimationFrame(draw);
   }
   window.TokyoStation3D={init};
@@ -1544,7 +1547,8 @@ const App = {
           </div>
           ${key === "start" ? `
           <div class="station3d" id="station3dSection">
-            <div class="station3d-title"><div><span>STATION MODEL · E09</span><h3>上野御徒町站｜3D 動線示意</h3></div><span class="station3d-badge">可旋轉</span></div>
+            <div class="station3d-title"><div><span>STATION MODEL · E09 · V1.5.2</span><h3>上野御徒町站｜3D 動線示意</h3></div><span class="station3d-badge">可旋轉</span></div>
+            <p class="station3d-status" data-station-status>模型載入中…</p>
             <canvas id="station3dCanvas" class="station3d-canvas" aria-label="上野御徒町站三層動線示意，包含地面入口、地下大廳與大江戶線月台；可拖曳旋轉、縮放。" role="img"></canvas>
             <div class="station3d-actions" role="group" aria-label="模型視角">
               <button type="button" data-station-view="reset" class="active">立體</button>
@@ -1629,7 +1633,11 @@ const App = {
       } catch (error) {
         console.error("3D 模型載入失敗", error);
         const box = stationCanvas.closest(".station3d");
-        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.5.1 已更新。</p>');
+        if (box) {
+          const badge = box.querySelector('[data-station-status]');
+          if (badge) badge.textContent='控制器未啟動 · 請確認上傳的 app.js';
+          box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.5.2 已更新。</p>');
+        }
       }
     }
     app.querySelectorAll('a[href="#station3dSection"]').forEach(link => link.addEventListener("click", event => {

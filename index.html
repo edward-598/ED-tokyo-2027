@@ -8,7 +8,7 @@
   <title>Tokyo 2027 Training</title>
 
   <!--
-    V1.5.1：交通頁加入上野御徒町站互動 3D 示意
+    V1.5.2：交通頁加入上野御徒町站互動 3D 示意
     1) Today：今天該做什麼
     2) Training Calendar：整體課表與完成狀態
     3) Daily Workout：RUN / CLASS / STRENGTH / GYM / RECOVERY
@@ -20,14 +20,14 @@
   -->
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=152" />
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
       <div>
         <p class="eyebrow">MARATHON TRAINING</p>
-        <h1>TOKYO 2027</h1>
+        <h1>TOKYO 2027</h1><span class="release-tag" aria-label="網站版本">v1.5.2</span>
       </div>
       <button id="resetBtn" class="ghost-button" type="button" title="清除本機完成紀錄">Reset</button>
     </header>
@@ -86,6 +86,6 @@
 
   <script src="js/storage.js"></script>
   <script src="js/calendar.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=152"></script>
 </body>
 </html>
