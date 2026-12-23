@@ -1010,3 +1010,11 @@ h3 { font-size: 1rem; margin-bottom: 8px; }
 .station3d-keyfacts span{border:1px solid rgba(255,255,255,.11);border-radius:10px;padding:10px;color:#DFEDF4;font-size:.76rem;line-height:1.5}
 .station3d-keyfacts b{display:block;color:#81DAED;font-size:.7rem;margin-bottom:3px}
 @media(max-width:430px){.station3d-keyfacts{grid-template-columns:1fr}}
+
+
+/* V1.4.9：Course Timeline 街景快捷入口 */
+.timeline-km-link { text-decoration:none; cursor:pointer; gap:5px; transition:transform .15s ease, box-shadow .15s ease; }
+.timeline-km-link:hover, .timeline-km-link:focus-visible { transform:translateY(-1px); box-shadow:0 0 0 3px rgba(255,193,224,.2); }
+.streetview-arrow { font-size:1.05em; font-weight:900; }
+.timeline-body .streetview-meta { margin:7px 0 0; font-size:.77rem; line-height:1.55; color:#f8a6d0; }
+.streetview-disclaimer { margin:10px 3px 20px; font-size:.78rem; line-height:1.7; color:#aeb5c2; }

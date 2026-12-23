@@ -1,5 +1,5 @@
 /* ===============================================================
-  TOKYO 2027 - 站體 3D 動線示意 V1.4.8
+  TOKYO 2027 - 站體 3D 動線示意 V1.4.9
   純 Canvas 透視投影渲染：不依賴外部 CDN，離線 PWA 也能使用。
   地面／大廳／月台採概念模型，不是精確建築圖或導航依據。
   觸控：單指旋轉、雙指縮放。滑鼠：拖曳旋轉、滾輪縮放。
@@ -1378,6 +1378,16 @@ const App = {
   renderCourse() {
     const app = document.getElementById("app");
     const info = this.data.courseInfo || {};
+    // 官方逐公里地標：Google 街景以附近道路全景顯示，並非精準的公里標誌位置。
+    // 地圖入口只影響外部連結，不讀寫訓練紀錄。
+    const streetViews = {
+      "0–5K": { km: "5K", place: "武藏野美術大學市谷校區前", lat: 35.6930, lng: 139.7350 },
+      "10–15K": { km: "15K", place: "クオリア日本橋浜町前", lat: 35.6883, lng: 139.7860 },
+      "15–21K": { km: "21K", place: "兩國 M-1 Garden 前", lat: 35.6950, lng: 139.7970 },
+      "24–30K": { km: "30K", place: "明治座前", lat: 35.687865, lng: 139.787030 },
+      "35–38K": { km: "38K", place: "NEC 日本電氣本社前", lat: 35.6494, lng: 139.74809 },
+      "38–42.2K": { km: "41K", place: "日比谷公園前交番前", lat: 35.6750, lng: 139.7580 }
+    };
     app.innerHTML = `
       <section class="card hero-card">
         <span class="phase-pill">COURSE INFO</span>
@@ -1399,13 +1409,21 @@ const App = {
       <section class="card course-timeline">
         ${(info.highlights || []).map(item => `
           <div class="timeline-item">
-            <div class="timeline-km">${item.km}</div>
+            ${streetViews[item.km] ? `
+              <a class="timeline-km timeline-km-link" target="_blank" rel="noopener noreferrer"
+                 href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=${streetViews[item.km].lat}%2C${streetViews[item.km].lng}"
+                 aria-label="開啟 ${streetViews[item.km].km} 附近 Google 地圖街景：${streetViews[item.km].place}"
+                 title="${streetViews[item.km].km}｜${streetViews[item.km].place}｜開啟街景">
+                <span>${item.km}</span><span class="streetview-arrow" aria-hidden="true">↗</span>
+              </a>` : `<div class="timeline-km">${item.km}</div>`}
             <div class="timeline-body">
               <h3>${item.title}</h3>
               <p>${item.detail}</p>
+              ${streetViews[item.km] ? `<p class="streetview-meta">📍 ${streetViews[item.km].km}｜${streetViews[item.km].place}　·　點粉紅色標籤開啟街景</p>` : ""}
             </div>
           </div>`).join("")}
       </section>
+      <p class="streetview-disclaimer">街景連結指向官方公里地標附近的道路全景，位置可能因 Google 街景更新而偏移；請以大會賽道圖確認實際跑步路線。</p>
 
       <div class="section-title"><h2>OFFICIAL MARKERS</h2><small>公開路線關鍵點</small></div>
       <section class="card">
@@ -1561,7 +1579,7 @@ const App = {
       } catch (error) {
         console.error("3D 模型載入失敗", error);
         const box = stationCanvas.closest(".station3d");
-        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.4.8 已更新。</p>');
+        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.4.9 已更新。</p>');
       }
     }
     app.querySelectorAll('a[href="#station3dSection"]').forEach(link => link.addEventListener("click", event => {
