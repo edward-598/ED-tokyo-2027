@@ -1,5 +1,5 @@
 /* ===============================================================
-  TOKYO 2027 - 站體 3D 動線示意 V1.4.7
+  TOKYO 2027 - 站體 3D 動線示意 V1.4.8
   純 Canvas 透視投影渲染：不依賴外部 CDN，離線 PWA 也能使用。
   地面／大廳／月台採概念模型，不是精確建築圖或導航依據。
   觸控：單指旋轉、雙指縮放。滑鼠：拖曳旋轉、滾輪縮放。
@@ -1391,7 +1391,7 @@ const App = {
 
       <div class="section-title"><h2>COURSE MAP</h2><small>賽道地圖</small></div>
       <section class="card map-card">
-        <img class="course-map-image" src="assets/tokyo-course-map.svg" alt="東京馬拉松賽道簡化示意圖，標示起點、上野廣小路折返、半馬、富岡八幡宮折返、田町站折返與終點。" />
+        <img class="course-map-image" src="assets/tokyo-course-map.png" alt="東京馬拉松賽道簡化示意圖，標示起點、上野廣小路折返、半馬、富岡八幡宮折返、田町站折返與終點。" />
         <p class="history-note">此圖為依東京馬官方公開賽道路線整理的簡化示意圖，用於網站快速閱讀；實際細節仍以官方賽道圖與大會公告為準。</p>
       </section>
 
@@ -1561,7 +1561,7 @@ const App = {
       } catch (error) {
         console.error("3D 模型載入失敗", error);
         const box = stationCanvas.closest(".station3d");
-        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.4.7 已更新。</p>');
+        if (box) box.insertAdjacentHTML("beforeend", '<p class="station3d-error">模型載入失敗，請重新整理頁面並確認 V1.4.8 已更新。</p>');
       }
     }
     app.querySelectorAll('a[href="#station3dSection"]').forEach(link => link.addEventListener("click", event => {
